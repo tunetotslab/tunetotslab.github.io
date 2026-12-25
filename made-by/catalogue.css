@@ -85,3 +85,6 @@
   .catalogue-end h2{font-size:47px}
 }
 @media(prefers-reduced-motion:reduce){.catalogue-link{transition:none}}
+
+@media(max-width:700px){.catalogue-link strong{font-size:13px;overflow-wrap:normal}.catalogue-link[href="#metronome"] strong{white-space:nowrap;font-size:12.5px;letter-spacing:-.045em}}
+@media(max-width:360px){.catalogue-list{grid-template-columns:1fr}.catalogue-link strong,.catalogue-link[href="#metronome"] strong{font-size:16px}}
