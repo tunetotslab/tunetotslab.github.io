@@ -346,3 +346,5 @@ footer .brand{font-size:20px}
  .made-at-lab-copy .button{margin-top:12px}
  .made-at-lab-art img{filter:drop-shadow(4px 5px 0 rgba(23,19,28,.23))}
 }
+
+@media(min-width:901px){.intro-grid{grid-template-areas:"intro-title ." "intro-photo intro-text"}.intro-grid>.big-copy{padding-top:0;margin-top:0}.intro-grid>.big-copy>p:first-child{margin-top:0}}
