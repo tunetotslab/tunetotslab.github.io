@@ -1,0 +1,15 @@
+/* Shared Tune Tots arrows. The original right-arrow stroke, in six orientations.
+   SVG masks inherit the local ink or paper color; no font or emoji rendering. */
+:root{--tt-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11m-4-4 4 4-4 4' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.arrow-right{--tt-turn:0deg}.arrow-up-right{--tt-turn:-45deg}.arrow-up{--tt-turn:-90deg}.arrow-down-right{--tt-turn:45deg}.arrow-down{--tt-turn:90deg}
+.brand-arrow,.brand-link:after,.brand-arrow-badge:after{display:inline-block;width:14px;height:14px;flex:0 0 auto;background-color:currentColor;-webkit-mask:var(--tt-arrow) center/contain no-repeat;mask:var(--tt-arrow) center/contain no-repeat;transform:rotate(var(--tt-turn,0deg));vertical-align:middle}
+.brand-link{display:inline-flex;align-items:center;gap:8px}
+.brand-link:after,.brand-arrow-badge:after{content:""}
+.brand-arrow-badge:after{width:15px;height:15px}
+.catalogue-brands .brand-arrow-badge{display:grid;place-items:center}
+.footer-products strong{display:inline-flex;align-items:center;gap:7px}
+.footer-products strong .brand-arrow{margin-left:0}
+.editorial-shot figcaption .brand-arrow{width:14px;height:14px}
+.hand-note .brand-arrow{width:16px;height:16px}
+@media(max-width:700px){.brand-arrow-badge:after{width:12px;height:12px}}
+@media(max-width:600px){.program-steps .brand-arrow{display:none}}

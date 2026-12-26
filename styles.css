@@ -276,3 +276,45 @@ footer .brand{font-size:20px}
   .result-stamp:active{transform:translate(5px,6px) rotate(-5deg);box-shadow:2px 2px 0 var(--ink);background:var(--pink)}
 }
 @media(prefers-reduced-motion:reduce){.marquee-track{animation-play-state:paused}.reveal-on-scroll{opacity:1;transform:none}}
+
+/* Main page: increased air between display type and the camp photo story. */
+.hero h1 span:last-child{margin-top:.065em}
+@media(min-width:901px){
+ .hero h1{row-gap:.10em}
+ .hero h1 span:last-child{margin-top:.14em}
+}
+.intro{min-height:0;padding-bottom:95px;border-bottom:var(--border)}
+.intro-grid{grid-template-areas:"intro-title intro-text" "intro-photo intro-text";grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:8vw;row-gap:25px;align-items:start;align-content:start}
+.intro-heading{grid-area:intro-title}
+.intro-heading h2{margin-bottom:0}
+.intro-grid>.big-copy{grid-area:intro-text;min-width:0}
+.intro-camp-photo{grid-area:intro-photo;margin:0;align-self:start;min-width:0;max-width:660px;width:100%;border:var(--border);border-radius:24px;overflow:hidden;background:var(--ink);box-shadow:7px 8px 0 var(--ink)}
+.intro-camp-photo img{width:100%;height:auto;display:block;aspect-ratio:5/4;object-fit:cover;object-position:center 18%}
+.intro-camp-photo figcaption{display:block;padding:13px 16px;background:var(--pink);border-top:var(--border);font-size:10px;font-weight:900;letter-spacing:.10em;line-height:1.3}
+@media(max-width:900px){
+ .intro{padding-bottom:75px}
+ .intro-grid{grid-template-areas:"intro-title" "intro-text" "intro-photo";grid-template-columns:1fr;gap:22px}
+ .intro-camp-photo{max-width:100%;width:100%}
+ .intro-grid .big-copy{padding-top:0}
+}
+@media(max-width:600px){
+ .intro{padding-bottom:54px}
+ .intro-grid{gap:18px}
+ .intro-camp-photo{border-radius:17px;box-shadow:4px 5px 0 var(--ink)}
+ .intro-camp-photo img{aspect-ratio:5/4}
+ .intro-camp-photo figcaption{padding:10px 12px;font-size:9px}
+}
+
+/* Portrait: show the complete approved poster, with its original branding. */
+.teacher{background:var(--pink);border-bottom:var(--border);gap:7vw;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.teacher-photo{min-height:0;transform:none;border-radius:20px;box-shadow:7px 8px 0 var(--ink);background:#ffc700;overflow:hidden;max-width:610px;width:100%;margin:auto}
+.teacher-photo>img{position:static;display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+.teacher-bio strong em{font-weight:900;font-style:italic}
+@media(max-width:900px){.teacher{grid-template-columns:1fr;gap:34px}.teacher-photo{max-width:min(100%,520px);min-height:0}}
+@media(max-width:600px){.teacher-photo{border-radius:16px;box-shadow:4px 5px 0 var(--ink)}}
+
+/* The mascot supports the left-hand philosophy headline rather than competing with the copy. */
+.philosophy-grid{padding-right:0}
+.philosophy-grid .philosophy-mascot-left{position:relative;right:auto;bottom:auto;top:auto;display:block;width:min(58%,260px);height:auto;margin:30px auto 0 0;transform:rotate(4deg);z-index:1}
+@media(max-width:900px){.philosophy-grid .philosophy-mascot-left{width:min(48%,210px);margin:15px 0 4px}}
+@media(max-width:600px){.philosophy-grid .philosophy-mascot-left{width:min(46%,180px);margin:10px 0 0}}
