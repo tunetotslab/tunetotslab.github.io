@@ -202,3 +202,6 @@
 .catalogue-brands .brand-gunk .catalogue-brand{padding-inline:2px}.catalogue-brands .brand-gunk .catalogue-brand>img{max-width:100%}
 
 .catalogue-brands .brand-gunk .catalogue-brand{padding:0;overflow:visible}.catalogue-brands .brand-gunk .catalogue-brand>img{height:132%;max-width:100%;width:100%;object-fit:contain;flex-shrink:0}
+
+/* Approved Echo Bungalow monochrome mark with one character. */
+.product-echo-bungalow .echo-logo{width:min(100%,410px);height:auto;max-height:none;object-fit:contain}.catalogue-brands .brand-echo .catalogue-brand{padding:0 2px}.catalogue-brands .brand-echo .catalogue-brand>img{width:100%;height:100%;max-width:230px;object-fit:contain}
