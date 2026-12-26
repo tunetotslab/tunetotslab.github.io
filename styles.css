@@ -351,3 +351,26 @@ footer .brand{font-size:20px}
 
 /* Prevent descenders and ascenders from touching between large heading lines. */
 .program-head h2,.course-head h2{line-height:1.04}
+
+/* Compact product identity strip on the green feature. */
+.lab-product-strip{grid-column:1/-1;width:100%;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:9px;margin:0 auto}
+.lab-product-badge{min-width:0;display:grid;grid-template-rows:54px auto;justify-items:stretch;align-items:center;gap:7px;border:var(--border);border-radius:14px;padding:12px 9px 9px;background:var(--white);color:var(--ink);transition:transform .18s,box-shadow .18s}
+.lab-product-badge img{width:100%;height:100%;object-fit:contain;display:block}
+.lab-product-badge span{font-size:9px;font-weight:900;letter-spacing:.015em;line-height:1.1;display:flex;justify-content:space-between;align-items:center;gap:4px}
+.lab-product-badge .brand-arrow{width:11px;height:11px}
+.lab-product-badge:hover,.lab-product-badge:focus-visible{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.lab-brand-field{background:#e3f1bf}.lab-brand-chenpler{background:var(--ink);color:var(--white)}.lab-brand-metronome{background:var(--yellow)}.lab-brand-vocablik{background:var(--pink)}.lab-brand-echo{background:#c7efb7}.lab-brand-gunk{background:var(--purple)}.lab-brand-vjam{background:#231c2b;color:var(--white)}.lab-brand-coil{background:#443249;color:var(--white)}
+/* The three original performance photographs, in their presentation order. */
+.performance{background:var(--pink);border-bottom:var(--border);padding:82px 5vw}
+.performance-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:7vw;margin-bottom:36px}
+.performance-head h2{line-height:1.02;margin:0}
+.performance-copy{max-width:650px;font-size:20px;line-height:1.35}
+.performance-copy p{margin:0 0 16px}.performance-copy p:last-child{margin-bottom:0}
+.performance-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.performance-gallery figure{min-width:0;margin:0;border:var(--border);border-radius:21px;overflow:hidden;background:var(--ink);box-shadow:6px 7px 0 var(--ink)}
+.performance-gallery img{display:block;width:100%;height:auto;aspect-ratio:1100/733;object-fit:contain}
+.performance-gallery figcaption{border-top:var(--border);background:var(--yellow);padding:13px 17px;font-size:12px;font-weight:900;letter-spacing:.02em;line-height:1.2}
+.performance-gallery figure:nth-child(2) figcaption{background:var(--green)}.performance-gallery figure:nth-child(3) figcaption{background:var(--purple)}
+@media(max-width:1000px){.lab-product-strip{grid-template-columns:repeat(4,minmax(0,1fr))}.performance-head{grid-template-columns:1fr;align-items:start;gap:20px}.performance{padding:68px 6vw}}
+@media(max-width:700px){.performance-gallery{grid-template-columns:1fr;gap:18px}.performance-gallery figure{border-radius:17px;box-shadow:4px 5px 0 var(--ink)}.performance-copy{font-size:17px}.performance-head{margin-bottom:28px}.performance{padding:54px 6vw}}
+@media(max-width:600px){.lab-product-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lab-product-badge{grid-template-rows:46px auto;padding:9px 8px 7px}.lab-product-badge span{font-size:9px}}
