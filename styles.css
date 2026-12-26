@@ -374,3 +374,20 @@ footer .brand{font-size:20px}
 @media(max-width:1000px){.lab-product-strip{grid-template-columns:repeat(4,minmax(0,1fr))}.performance-head{grid-template-columns:1fr;align-items:start;gap:20px}.performance{padding:68px 6vw}}
 @media(max-width:700px){.performance-gallery{grid-template-columns:1fr;gap:18px}.performance-gallery figure{border-radius:17px;box-shadow:4px 5px 0 var(--ink)}.performance-copy{font-size:17px}.performance-head{margin-bottom:28px}.performance{padding:54px 6vw}}
 @media(max-width:600px){.lab-product-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lab-product-badge{grid-template-rows:46px auto;padding:9px 8px 7px}.lab-product-badge span{font-size:9px}}
+
+/* Genuine photo of collaborative sound experiments, replacing the mascot. */
+.philosophy-camp-photo{margin:30px 0 0;width:100%;border:var(--border);border-radius:22px;overflow:hidden;background:var(--ink);box-shadow:6px 7px 0 var(--ink)}
+.philosophy-camp-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.philosophy-camp-photo figcaption{padding:11px 14px;background:var(--yellow);font-size:10px;font-weight:900;letter-spacing:.08em;line-height:1.2;border-top:var(--border)}
+/* Eight practical meetings, matching the order in the course presentation. */
+.result .result-copy h2{line-height:1.02}
+.result-lessons{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;gap:12px;margin:0;padding:0}
+.result-lessons li{min-width:0;border:var(--border);border-radius:18px;padding:17px 18px;background:var(--white);box-shadow:4px 5px 0 var(--ink)}
+.result-lessons li:nth-child(4n+2){background:var(--yellow)}
+.result-lessons li:nth-child(4n+3){background:var(--pink)}
+.result-lessons li:nth-child(4n){background:#b9f2bf}
+.result-lessons small{font-size:11px;letter-spacing:.1em;font-weight:900}
+.result-lessons h3{font-size:clamp(19px,2.1vw,29px);line-height:1.04;letter-spacing:-.04em;margin:9px 0 8px}
+.result-lessons p{font-size:14px;line-height:1.35;margin:0}
+@media(max-width:1000px){.result-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.philosophy-camp-photo{margin-top:22px}}
+@media(max-width:600px){.result-lessons{gap:8px}.result-lessons li{padding:13px 11px;border-radius:13px;box-shadow:3px 4px 0 var(--ink)}.result-lessons h3{font-size:18px;overflow-wrap:anywhere}.result-lessons p{font-size:13px}.philosophy-camp-photo{border-radius:16px;box-shadow:4px 5px 0 var(--ink);margin-top:20px}.philosophy-camp-photo figcaption{font-size:9px}}
