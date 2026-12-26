@@ -391,3 +391,6 @@ footer .brand{font-size:20px}
 .result-lessons p{font-size:14px;line-height:1.35;margin:0}
 @media(max-width:1000px){.result-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.philosophy-camp-photo{margin-top:22px}}
 @media(max-width:600px){.result-lessons{gap:8px}.result-lessons li{padding:13px 11px;border-radius:13px;box-shadow:3px 4px 0 var(--ink)}.result-lessons h3{font-size:18px;overflow-wrap:anywhere}.result-lessons p{font-size:13px}.philosophy-camp-photo{border-radius:16px;box-shadow:4px 5px 0 var(--ink);margin-top:20px}.philosophy-camp-photo figcaption{font-size:9px}}
+
+/* Keep decorative artwork in normal vertical flow on smaller screens. */
+@media(max-width:900px){.result .result-mascot{position:relative;display:block;right:auto;bottom:auto;margin:16px 0 28px auto;max-width:100%;z-index:0}.result .result-lessons{position:relative;z-index:1;margin-top:8px}}

@@ -13,3 +13,12 @@
 .hand-note .brand-arrow{width:16px;height:16px}
 @media(max-width:700px){.brand-arrow-badge:after{width:12px;height:12px}}
 @media(max-width:600px){.program-steps .brand-arrow{display:none}}
+
+/* Align hamburger and its open-state cross to the actual centre of either button size. */
+.mobile-menu-toggle span{left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:center}
+.mobile-menu-toggle span:nth-child(1){top:calc(50% - 6px)}
+.mobile-menu-toggle span:nth-child(2){top:50%}
+.mobile-menu-toggle span:nth-child(3){top:calc(50% + 6px)}
+.menu-open .mobile-menu-toggle span:nth-child(1){top:50%;transform:translate(-50%,-50%) rotate(45deg)}
+.menu-open .mobile-menu-toggle span:nth-child(2){top:50%;transform:translate(-50%,-50%);opacity:0}
+.menu-open .mobile-menu-toggle span:nth-child(3){top:50%;transform:translate(-50%,-50%) rotate(-45deg)}
