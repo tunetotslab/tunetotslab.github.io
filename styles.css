@@ -401,3 +401,6 @@ footer .brand{font-size:20px}
 
 /* Give the approved Gunk Punk mark slightly more space, without cropping. */
 .lab-product-badge.lab-brand-gunk{padding-inline:4px}.lab-product-badge.lab-brand-gunk span{padding-inline:5px}
+
+/* Bigger Gunk Punk wordmark without altering the PNG or card grid. */
+.lab-product-badge.lab-brand-gunk img{height:128%;width:100%;align-self:center;object-fit:contain}
