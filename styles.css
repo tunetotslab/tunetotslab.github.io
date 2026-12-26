@@ -398,5 +398,3 @@ footer .brand{font-size:20px}
 /* The course mascot is decorative on desktop and omitted on stacked mobile layouts. */
 @media(max-width:900px){.result .result-mascot{display:none}.result .result-lessons{margin-top:24px}}
 
-/* Gunk Punk: original mark without green dots; more room for the characters. */
-.lab-product-badge.lab-brand-gunk{padding-left:3px;padding-right:3px}.lab-product-badge.lab-brand-gunk span{padding-inline:6px}.lab-product-badge.lab-brand-gunk img{width:100%;max-width:none;object-fit:contain}
