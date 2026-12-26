@@ -394,3 +394,6 @@ footer .brand{font-size:20px}
 
 /* Keep decorative artwork in normal vertical flow on smaller screens. */
 @media(max-width:900px){.result .result-mascot{position:relative;display:block;right:auto;bottom:auto;margin:16px 0 28px auto;max-width:100%;z-index:0}.result .result-lessons{position:relative;z-index:1;margin-top:8px}}
+
+/* The course mascot is decorative on desktop and omitted on stacked mobile layouts. */
+@media(max-width:900px){.result .result-mascot{display:none}.result .result-lessons{margin-top:24px}}
