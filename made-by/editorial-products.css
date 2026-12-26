@@ -150,3 +150,50 @@
 /* Uniform horizontal frames in each product, including its opening section */
 .product-chenpler .editorial-media .editorial-shot,.product-chenpler .editorial-intro .editorial-shot,.product-chenpler .editorial-media.mode-stack.equal-wide .editorial-shot{width:100%;max-width:610px;justify-self:center}
 .product-vocablik .editorial-media .editorial-shot,.product-vocablik .editorial-media.mode-stack.equal-voc .editorial-shot{width:100%;max-width:580px;justify-self:center}
+
+/* Tune Tots product navigation: original brand marks on consistent cards. */
+.catalogue-list.catalogue-brands{gap:12px}
+.catalogue-brands .catalogue-link{display:grid;grid-template-columns:1fr auto;grid-template-rows:14px 82px auto;gap:9px;align-items:center;min-height:154px;padding:14px 16px;border-radius:20px;position:relative}
+.catalogue-brands .catalogue-link small{grid-row:1;grid-column:1;align-self:center}
+.catalogue-brands .catalogue-link .catalogue-brand{grid-row:2;grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;min-width:0;height:82px;padding:6px 8px}
+.catalogue-brand>img{display:block;width:100%;height:100%;max-width:210px;object-fit:contain}
+.catalogue-brands .catalogue-link strong{grid-row:3;grid-column:1;font-size:13px;line-height:1.1;font-weight:900;letter-spacing:.015em;overflow-wrap:normal}
+.catalogue-brands .catalogue-link>span{grid-row:3;grid-column:2;margin:0;align-self:center;width:29px;height:29px;font-size:17px;background:var(--paper);color:var(--ink)}
+.catalogue-brands .brand-field{background:#e3f1bf}
+.catalogue-brands .brand-chenpler{background:var(--ink);color:var(--white)}
+.catalogue-brands .brand-metronome{background:var(--yellow)}
+.catalogue-brands .brand-vocablik{background:var(--pink)}
+.catalogue-brands .brand-echo{background:var(--green)}
+.catalogue-brands .brand-gunk{background:var(--purple)}
+.catalogue-brands .brand-vjam{background:#231c2b;color:var(--white)}
+.catalogue-brands .brand-coil{background:#443249;color:var(--white)}
+.catalogue-brands .brand-vjam .catalogue-brand>img{max-width:152px}
+.catalogue-brands .brand-coil .catalogue-brand>img:first-child{width:66%;max-width:175px;order:2}
+.catalogue-brands .brand-coil .catalogue-coil-symbol{width:29%;max-width:65px}
+.catalogue-brands .brand-echo .catalogue-brand>img{max-width:230px}
+/* Screens use a single clean edge, no padded or nested screen shapes. */
+.product-metronome .equal-phones .shot-open{display:block;aspect-ratio:auto;padding:0;border:2px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 6px 0 var(--ink);background:var(--paper)}
+.product-metronome .equal-phones .shot-open img{width:100%;height:auto;aspect-ratio:375/812;object-fit:cover;object-position:center;border-radius:0;background:var(--paper);display:block}
+.product-metronome .equal-phones .editorial-shot figcaption{margin-top:14px}
+.product-vocablik .equal-voc .shot-open{aspect-ratio:auto;display:block;overflow:hidden;border-radius:15px;padding:0;box-shadow:5px 6px 0 var(--ink);background:var(--paper)}
+.product-vocablik .equal-voc .shot-open img{width:100%;height:auto;object-fit:contain;display:block;border-radius:0}
+.product-vocablik .editorial-media .editorial-shot{max-width:620px}
+.product-vocablik .editorial-media.mode-stack .editorial-shot{max-width:620px}
+.tone-coil{--bg:#382a43;--fg:var(--white);--mark:var(--white);--accent:var(--pink);--soft:#4a3950}
+.coil-brand-lockup.coil-brand-free{padding:0;background:none;border:0;border-radius:0;gap:20px;width:fit-content;max-width:100%;margin-bottom:30px}
+.coil-brand-lockup.coil-brand-free>img:first-child{width:66px;height:66px;object-fit:contain}
+.coil-brand-lockup.coil-brand-free .editorial-logo{width:min(300px,70%);max-width:300px;max-height:75px;margin:0;object-fit:contain}
+.echo-logo{width:min(100%,390px);max-height:none;margin:0 0 24px}
+@media(max-width:1000px){.catalogue-brands .catalogue-link{min-height:150px}}
+@media(max-width:700px){
+ .catalogue-list.catalogue-brands{gap:9px}
+ .catalogue-brands .catalogue-link{grid-template-rows:12px 60px auto;min-height:116px;padding:10px 8px;gap:6px;border-radius:14px}
+ .catalogue-brands .catalogue-link .catalogue-brand{height:60px;padding:4px}
+ .catalogue-brands .catalogue-link strong,.catalogue-brands .catalogue-link[href="#metronome"] strong{font-size:10px;white-space:normal}
+ .catalogue-brands .catalogue-link>span{width:21px;height:21px;font-size:13px}
+ .product-metronome .equal-phones .shot-open{border-radius:15px;box-shadow:3px 4px 0 var(--ink)}
+ .product-vocablik .equal-voc .shot-open{border-radius:11px;box-shadow:3px 4px 0 var(--ink)}
+ .coil-brand-lockup.coil-brand-free{gap:14px}
+ .coil-brand-lockup.coil-brand-free>img:first-child{width:52px;height:52px}
+ .coil-brand-lockup.coil-brand-free .editorial-logo{width:min(240px,70%)}
+}
