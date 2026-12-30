@@ -25,8 +25,6 @@
   gap: clamp(26px,2.6vw,40px) 4.4vw;
   align-items: center;
 }
-.vj-top,.vj-tools {display:flex;align-items:center;justify-content:space-between;gap:12px}
-.vj-top {grid-column:1/-1}
 .product-vjam button {
   cursor: pointer;
   background: none;
@@ -35,33 +33,11 @@
   font: inherit;
   padding: 0;
 }
-.product-vjam :is(a,button):focus-visible {outline:3px solid var(--pink);outline-offset:4px}
-.vj-top a,.vj-tools a,.vj-mode {
-  font-size: 14px;
-  font-weight: 700;
-  background:#262626;
-  border-radius: 99px;
-  border: 1px solid #ffffff38;
-}
-.vj-top a,.vj-tools a {padding:12px 17px;white-space:nowrap;flex:none}
-.product-vjam .brand-link:hover,.vj-mode button:hover {color:var(--pink)}
-.vj-mark {width:min(85%,360px);position:relative;margin:-3% 0 4% -3.7%}
+.product-vjam button:focus-visible {outline:3px solid var(--pink);outline-offset:4px}
+.vj-mark {width:min(96%,416px);position:relative;margin:-3% 0 4% -4.6%}
 .vj-mark img,.vj-mark canvas {width:100%;height:auto}
 .vj-mark canvas {position:absolute;inset:0;height:100%}
 .vj-mark:has(canvas:not([hidden])) img {visibility:hidden}
-.vj-mark button {
-  position:absolute;
-  right:-38px;
-  bottom:6%;
-  width:38px;
-  height:38px;
-  border-radius:50%;
-  background:#ffffff0d;
-  border:1px solid #ffffff36;
-}
-.vj-mark button:hover {background:#ffffff21}
-.vj-mark button:before {content:"";display:block;margin:auto;width:4px;height:12px;border-inline:3px solid}
-.vj-mark button[aria-pressed=true]:before {width:0;height:0;border:7px solid transparent;border-right:0;border-left:10px solid;margin-left:14px}
 .vj-copy h2 {
   margin:0 0 .38em;
   font-size:clamp(44px,4.55vw,68px);
@@ -70,65 +46,55 @@
 }
 .vj-copy h2 i {font-family:Georgia,serif;font-weight:400;letter-spacing:-.06em;color:var(--pink)}
 .vj-copy p {max-width:26em;font-size:clamp(18px,1.44vw,22px);letter-spacing:-.018em;line-height:1.4;margin:0}
-.vj-copy p+p {margin-top:.8em;color:#d4d1d1}
+.vj-copy p+p {margin-top:.72em;color:#d4d1d1}
 .vj-gallery {display:grid;gap:16px;min-width:0}
-.vj-mode {display:flex;align-items:center;padding:4px}
-.vj-mode button {padding:9px 17px;border-radius:99px}
-.vj-mode button[aria-pressed=true] {background:#faf7f2;color:#171717}
 .vj-screen {
   background:#090909;
   border-radius:18px;
   overflow:hidden;
-  aspect-ratio:1216/844;
+  aspect-ratio:1264/854;
   box-shadow:0 20px 44px #0004,0 0 0 1px #ffffff50;
 }
-.vj-screen:focus-within {outline:3px solid var(--pink);outline-offset:4px}
-.vj-scene,.vj-scene a,.vj-screen img {width:100%;height:100%;object-fit:contain}
-.vj-scene a:not([hidden]) {display:block;cursor:zoom-in}
+.vj-scene {position:relative;width:100%;height:100%}
+.vj-scene img {width:100%;height:auto}
+/* Match the 16:9 canvas inside the 1264 x 854 SwiftUI window. */
+.vj-scene video {position:absolute;top:21.77986%;left:7.91139%;width:58.22785%;height:auto;aspect-ratio:16/9;pointer-events:none}
+.vj-scene video:not(.playing) {opacity:0}
+.vj-copy strong {font-weight:750;color:#fffaf7}
 .vj-choices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 button.vj-choice {
   display:grid;
   grid-template-columns:auto 1fr;
   align-items:center;
-  gap:0 10px;
+  gap:0 8px;
   text-align:left;
   background:#262626;
   border:2px solid #ffffff24;
   border-radius:14px;
   overflow:hidden;
 }
-.vj-choice img {grid-column:1/-1;width:100%;height:clamp(54px,5vw,82px);object-fit:cover}
+.vj-choice img {grid-column:1/-1;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
 .vj-choice span {font:12px monospace;color:#bbb;padding-left:14px}
-.vj-choice b {font-size:16px;padding:11px 0}
+.vj-choice b {font-size:clamp(14px,1.2vw,17px);padding:11px 0}
 .vj-choice:hover {border-color:#ffffff96}
 .vj-choice[aria-pressed=true] {border-color:var(--pink)}
 .vj-choice[aria-pressed=true] span {color:var(--pink)}
 @media(max-width:1000px) {
   .vj-layout {grid-template-columns:minmax(0,1fr);gap:28px;max-width:760px}
   .vj-copy {display:grid;grid-template-columns: .85fr 1.15fr;column-gap:7%;align-items:center}
-  .vj-mark {grid-row:1/4;margin:0 0 0 -4%}
+  .vj-mark {grid-row:1/5;margin:0 0 0 -4%}
   .vj-copy p {font-size:17px}
-  .vj-light {top:auto;width:100%;height:68%;mask-image:linear-gradient(transparent,#000);-webkit-mask-image:linear-gradient(transparent,#000)}
+  .vj-light {top:auto;width:100%;height:58%;mask-image:linear-gradient(transparent,#000);-webkit-mask-image:linear-gradient(transparent,#000)}
 }
 @media(max-width:650px) {
   .product-vjam {padding-inline:6vw}
-  .vj-top {align-items:center}
-  .vj-top .eyebrow {font-size:11px;max-width:18em;text-wrap:balance}
-  .vj-top a,.vj-tools a,.vj-mode {font-size:12px}
-  .vj-top a,.vj-tools a {padding:11px;gap:5px}
   .vj-copy {display:block}
   .vj-copy h2 {font-size:min(11.8vw,55px)}
-  .vj-mark {width:min(69%,265px);margin:-3% auto 4%}
-  .vj-mode button {padding:9px 10px}
+  .vj-mark {width:min(78%,300px);margin:-3% auto 4%}
   .vj-gallery {gap:12px}
   .vj-screen {border-radius:10px}
   .vj-choices {gap:6px}
   button.vj-choice {border-radius:10px;display:block;text-align:center}
-  .vj-choice b {display:block;font-size:13px;padding:9px 0}
+  .vj-choice b {display:block;font-size:clamp(11px,3.2vw,14px);padding:10px 0}
   .vj-choice span {display:none}
-  .vj-choice img {height:46px}
-}
-@media(max-width:360px) {
-  .vj-tools {gap:4px}
-  .vj-tools a,.vj-mode button {padding-inline:7px}
 }

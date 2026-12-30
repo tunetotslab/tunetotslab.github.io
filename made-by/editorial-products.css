@@ -165,7 +165,7 @@
 .catalogue-brands .brand-coil{background:var(--coil);color:var(--ink)}
 .brand-coil .catalogue-brand img,.tone-coil .coil-brand-free img{filter:brightness(0)}
 .catalogue-brands .brand-vjam .catalogue-brand{padding:0;overflow:visible}
-.catalogue-brands .brand-vjam .catalogue-brand>img{max-width:172px;height:128%}
+.catalogue-brands .brand-vjam .catalogue-brand>img{max-width:176px;height:151%}
 .catalogue-brands .brand-coil .catalogue-brand>img:first-child{width:66%;max-width:175px;order:2}
 .catalogue-brands .brand-coil .catalogue-coil-symbol{width:29%;max-width:65px}
 .catalogue-brands .brand-echo .catalogue-brand>img{max-width:230px}

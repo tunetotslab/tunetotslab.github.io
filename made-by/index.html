@@ -11,13 +11,13 @@
     <link rel="preload" href="../assets/fonts/noto-sans-armenian.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css?v=20261230-7">
     <link rel="stylesheet" href="catalogue.css?v=20261230-8">
-    <link rel="stylesheet" href="editorial-products.css?v=20261231-1">
+    <link rel="stylesheet" href="editorial-products.css?v=20261231-2">
     <link rel="stylesheet" href="../assets/ui/brand-arrows.css?v=20261230-7">
     <link rel="stylesheet" href="../assets/ui/shared.css?v=20261230-7">
-    <script defer src="translations.js?v=20261231-1"></script>
+    <script defer src="translations.js?v=20261231-3"></script>
     <script defer src="../content.js?v=20261230-7"></script>
-    <link rel="stylesheet" href="vjam.css?v=1">
-    <script defer src="vjam.js?v=1"></script>
+    <link rel="stylesheet" href="vjam.css?v=2">
+    <script defer src="vjam.js?v=2"></script>
   </head>
 <body>
     <header class="site-nav">
@@ -504,67 +504,45 @@
       <section class="editorial-product product-vjam" id="vjam" aria-labelledby="vjam-title">
         <img class="vj-light" src="../assets/products/vjam/light.webp" width="1600" height="900" alt="" loading="lazy">
         <div class="vj-layout">
-          <div class="vj-top">
-            <p class="eyebrow product-label">07 / VJam · Live visuals / macOS</p>
-            <a class="brand-link arrow-up" href="#products" data-key="allProducts">Все продукты</a>
-          </div>
+          <p class="eyebrow product-label">07 / VJam · Live visuals / macOS</p>
           <div class="vj-copy">
             <div class="vj-mark">
               <img src="../assets/products/vjam/rave.webp" width="1200" height="899" alt="VJam" loading="lazy">
               <canvas width="800" height="599" aria-hidden="true" hidden></canvas>
-              <button type="button" aria-pressed="false" aria-label="Пауза анимации логотипа" data-aria-label="vjamPause" hidden></button>
             </div>
             <h2 id="vjam-title" data-key="vjam0">Играй<br><i>изображением.</i></h2>
-            <p data-key="vjam1">VJam превращает музыку в живую проекцию. Подключи звук с микрофона или прямо с Mac и посмотри, как на каждый удар откликаются лепестки ириса.</p>
-            <p data-key="vjam2">Смешивай до шести слоёв, добавляй текст и сохраняй сцены в ленту. Во время концерта переключай их вручную или задай время переходов.</p>
+            <p data-key="vjam1">Нам всегда хотелось выходить на сцену со <strong>своими проекциями</strong>. Такими, чтобы нас узнавали ещё до первой ноты. Поэтому мы сделали VJam.</p>
+            <p data-key="vjam2">Подай звук <strong>прямо из приложения</strong> или <strong>с микрофона</strong>. Настрой реакцию на музыку, чтобы на каждом ударе цветок рассыпался на тысячи частиц.</p>
+            <p data-key="vjam3">Смешивай <strong>до шести слоёв</strong>, добавляй <strong>текст</strong> и <strong>сохраняй сцены</strong> в ленту. На концерте переключай их вручную или заранее настрой <strong>переходы</strong>.</p>
           </div>
           <div class="vj-gallery">
-            <div class="vj-tools">
-              <div class="vj-mode">
-                <button type="button" aria-pressed="true" data-key="vjamUI">Интерфейс</button>
-                <button type="button" aria-pressed="false" data-key="vjamOutput">Проекция</button>
-              </div>
-              <a class="vj-open brand-link arrow-up-right" href="../assets/products/vjam/iris-ui.webp" target="_blank" rel="noopener" data-key="vjamOpen">Открыть</a>
-            </div>
             <div class="vj-screen" aria-live="polite">
-                <div class="vj-scene">
-                  <a href="../assets/products/vjam/iris-ui.webp" target="_blank" rel="noopener">
-                    <img src="../assets/products/vjam/iris-ui.webp" width="2432" height="1688" loading="lazy" alt="VJam, сцена «Ирис». Фиолетовый ирис с рядами цифр на лепестках" data-alt="vjamApp0">
-                  </a>
-                  <a href="../assets/products/vjam/iris.webp" target="_blank" rel="noopener" hidden>
-                    <img src="../assets/products/vjam/iris.webp" width="1920" height="1080" loading="lazy" alt="Фиолетовый ирис с рядами цифр на лепестках" data-alt="vjamArt0">
-                  </a>
-                </div>
-                <div class="vj-scene" hidden>
-                  <a href="../assets/products/vjam/sunrise-ui.webp" target="_blank" rel="noopener">
-                    <img src="../assets/products/vjam/sunrise-ui.webp" width="2432" height="1688" loading="lazy" alt="VJam, сцена «Восход». Синие волны света над зернистым горизонтом" data-alt="vjamApp1">
-                  </a>
-                  <a href="../assets/products/vjam/sunrise.webp" target="_blank" rel="noopener" hidden>
-                    <img src="../assets/products/vjam/sunrise.webp" width="1920" height="1080" loading="lazy" alt="Синие волны света над зернистым горизонтом" data-alt="vjamArt1">
-                  </a>
-                </div>
-                <div class="vj-scene" hidden>
-                  <a href="../assets/products/vjam/shell-ui.webp" target="_blank" rel="noopener">
-                    <img src="../assets/products/vjam/shell-ui.webp" width="2432" height="1688" loading="lazy" alt="VJam, сцена «Раковина». Складки цвета слоновой кости с синими краями" data-alt="vjamApp2">
-                  </a>
-                  <a href="../assets/products/vjam/shell.webp" target="_blank" rel="noopener" hidden>
-                    <img src="../assets/products/vjam/shell.webp" width="1920" height="1080" loading="lazy" alt="Складки цвета слоновой кости с синими краями" data-alt="vjamArt2">
-                  </a>
-                </div>
+              <div class="vj-scene">
+                <img src="../assets/products/vjam/poppy-window.webp?v=4" width="2528" height="1708" loading="lazy" alt="VJam, Acid Herbarium. Цифры движутся в такт музыке среди полевых цветов." data-alt="vjamApp0">
+                <video muted loop playsinline preload="none" hidden aria-hidden="true" data-src="../assets/products/vjam/poppy.mp4?v=4"></video>
+              </div>
+              <div class="vj-scene" hidden>
+                <img src="../assets/products/vjam/tune-tots-window.webp" width="2528" height="1708" loading="lazy" alt="VJam, Ma. Надпись Tune Tots пульсирует в сцене «Раковина»." data-alt="vjamApp1">
+                <video muted loop playsinline preload="none" hidden aria-hidden="true" data-src="../assets/products/vjam/tune-tots.mp4"></video>
+              </div>
+              <div class="vj-scene" hidden>
+                <img src="../assets/products/vjam/pearl-window.webp?v=5" width="2528" height="1708" loading="lazy" alt="VJam, Liquid Matter. Перламутровые формы в сцене «Жемчуг» движутся в такт музыке." data-alt="vjamApp2">
+                <video muted loop playsinline preload="none" hidden aria-hidden="true" data-src="../assets/products/vjam/pearl.mp4?v=5"></video>
+              </div>
             </div>
             <div class="vj-choices">
-                <button type="button" class="vj-choice" aria-pressed="true">
-                  <img src="../assets/products/vjam/iris-small.webp" width="480" height="270" alt="" loading="lazy">
-                  <span>01</span> <b data-key="vjamScene0">Ирис</b>
-                </button>
-                <button type="button" class="vj-choice" aria-pressed="false">
-                  <img src="../assets/products/vjam/sunrise-small.webp" width="480" height="270" alt="" loading="lazy">
-                  <span>02</span> <b data-key="vjamScene1">Восход</b>
-                </button>
-                <button type="button" class="vj-choice" aria-pressed="false">
-                  <img src="../assets/products/vjam/shell-small.webp" width="480" height="270" alt="" loading="lazy">
-                  <span>03</span> <b data-key="vjamScene2">Раковина</b>
-                </button>
+              <button type="button" class="vj-choice" aria-pressed="true">
+                <img src="../assets/products/vjam/poppy-small.webp?v=4" width="640" height="360" alt="" loading="lazy">
+                <span>01</span> <b data-key="vjamScene0">Мак</b>
+              </button>
+              <button type="button" class="vj-choice" aria-pressed="false">
+                <img src="../assets/products/vjam/tune-tots-small.webp" width="640" height="360" alt="" loading="lazy">
+                <span>02</span> <b data-key="vjamScene1">Tune Tots</b>
+              </button>
+              <button type="button" class="vj-choice" aria-pressed="false">
+                <img src="../assets/products/vjam/pearl-small.webp?v=5" width="640" height="360" alt="" loading="lazy">
+                <span>03</span> <b data-key="vjamScene2">Жемчуг</b>
+              </button>
             </div>
           </div>
         </div>

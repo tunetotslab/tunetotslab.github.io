@@ -2,26 +2,45 @@
   const section = document.getElementById('vjam');
   const scenes = section.querySelectorAll('.vj-scene');
   const choices = section.querySelectorAll('.vj-choice');
-  const modes = section.querySelectorAll('.vj-mode button');
-  const open = section.querySelector('.vj-open');
-  let selected = 0, mode = 0;
-  function show() {
-    scenes.forEach((scene, i) => {
-      scene.hidden = i !== selected;
-      choices[i].setAttribute('aria-pressed', i === selected);
-      [...scene.children].forEach((link, j) => { link.hidden = j !== mode; });
-    });
-    modes.forEach((button, i) => button.setAttribute('aria-pressed', i === mode));
-    open.href = scenes[selected].children[mode].href;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let selected = 0, onScreen = false;
+
+  for (const video of section.querySelectorAll('video')) {
+    video.addEventListener('playing', () => video.classList.add('playing'));
+    video.addEventListener('error', () => video.classList.remove('playing'));
   }
-  choices.forEach((button, i) => button.addEventListener('click', () => {
-    selected = i;
-    show();
-  }));
-  modes.forEach((button, i) => button.addEventListener('click', () => {
-    mode = i;
-    show();
-  }));
+
+  function playScene() {
+    scenes.forEach((scene, i) => {
+      const video = scene.querySelector('video');
+      if (i !== selected || !onScreen || document.hidden || reduced.matches) {
+        video.pause();
+        video.hidden = true;
+        return;
+      }
+      if (!video.hasAttribute('src')) video.src = video.dataset.src;
+      video.hidden = false;
+      video.play().catch(error => {
+        if (error.name !== 'AbortError') video.hidden = true;
+      });
+    });
+  }
+  choices.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      selected = index;
+      scenes.forEach((scene, i) => {
+        scene.hidden = i !== index;
+        choices[i].setAttribute('aria-pressed', i === index);
+      });
+      playScene();
+    });
+  });
+  new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    playScene();
+  }).observe(section.querySelector('.vj-screen'));
+  reduced.addEventListener('change', playScene);
+  document.addEventListener('visibilitychange', playScene);
 
   // The original alpha fixes the lettering and all seven apertures in place.
   const logo = section.querySelector('.vj-mark');
@@ -61,21 +80,14 @@
     frame = (frame + 1) % 72;
   }
 
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let timer, visible = false;
-  const pause = logo.querySelector('button');
   function sync() {
     clearInterval(timer);
     canvas.hidden = reduced.matches;
-    pause.hidden = reduced.matches;
-    if (reduced.matches || document.hidden || !visible || pause.getAttribute('aria-pressed') === 'true') return;
+    if (reduced.matches || document.hidden || !visible) return;
     paint();
     timer = setInterval(paint, 1000 / 12);
   }
-  pause.addEventListener('click', () => {
-    pause.setAttribute('aria-pressed', pause.getAttribute('aria-pressed') !== 'true');
-    sync();
-  });
   function init() {
     reduced.addEventListener('change', sync);
     document.addEventListener('visibilitychange', sync);
