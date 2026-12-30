@@ -1,274 +1,435 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Tune Tots — детская музыкальная лаборатория в Дилижане, где дети сочиняют, записывают и исполняют собственную музыку.">
-  <title>TUNE TOTS — Music Laboratory</title>
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3">
-  <link rel="shortcut icon" href="/favicon.ico?v=3">
-  <link rel="stylesheet" href="styles.css?v=20261226-20">
-  <link rel="stylesheet" href="assets/ui/brand-arrows.css?v=20261226-2">
-</head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Tune Tots - детская музыкальная лаборатория в Дилижане, где дети сочиняют, записывают и исполняют собственную музыку." data-content="description">
+    <title data-key="title">TUNE TOTS - Music Laboratory</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3">
+    <link rel="shortcut icon" href="/favicon.ico?v=3">
+    <link rel="preload" href="assets/fonts/noto-sans-armenian.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=20261231-1">
+    <link rel="stylesheet" href="assets/ui/brand-arrows.css?v=20261230-7">
+    <link rel="stylesheet" href="assets/ui/shared.css?v=20261230-7">
+    <script defer src="translations.js?v=20261230-7"></script>
+    <script defer src="content.js?v=20261230-7"></script>
+  </head>
 <body>
-  <div class="noise"></div>
-
-  <header class="nav">
-    <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню"><span></span><span></span><span></span></button>
-    <a class="brand brand-image" href="#top"><img src="assets/logo/tune-tots-transparent.png" alt="Tune Tots"></a>
-    <nav>
-      <a href="#about">Лаборатория</a>
-      <a href="#course">Курс</a>
-      <a href="#program">Программа</a>
-      <a href="made-by/">Продукты</a>
-      <a href="#contact">Записаться</a>
-    </nav>
-    <a class="nav-cta external-arrow" href="https://instagram.com/tunetots_lab" target="_blank" rel="noopener">INSTAGRAM</a>
-  </header>
-  <div class="mobile-menu-backdrop" aria-hidden="true"></div>
-  <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
-    <p>Меню / Tune Tots Lab</p>
-    <nav aria-label="Мобильная навигация">
-      <a href="#about"><span>01</span>Лаборатория</a>
-      <a href="#course"><span>02</span>Курс</a>
-      <a href="#program"><span>03</span>Программа</a>
-      <a class="mobile-products-link" href="made-by/"><span>04</span>Наши приложения</a>
-      <a href="#contact"><span>05</span>Контакты</a>
-    </nav>
-    <small>PLAY · IMPROVISE · CREATE</small>
-  </aside>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">MUSIC LABORATORY / DILIJAN</p>
-        <h1><span>ИГРАЙ.</span><i>ИМПРОВИЗИРУЙ.</i><span>СОЗДАВАЙ.</span></h1>
-        <p class="hero-text">
-          Tune Tots — детская музыкальная лаборатория, где дети не просто
-          узнают, как устроена музыка, а сразу сочиняют, записывают и играют свою.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-dark down-arrow" href="#course">СМОТРЕТЬ КУРС</a>
-          <a class="text-link brand-link arrow-right" href="#about">УЗНАТЬ О ЛАБОРАТОРИИ</a>
+    <div class="noise"></div>
+    <header class="nav">
+      <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-aria-label="navLabel0"><span></span><span></span><span></span></button>
+      <div class="languages" role="group" aria-label="Язык" data-aria-label="navLabel1">
+        <button type="button" class="language-toggle" aria-expanded="false" aria-controls="language-options">RU</button>
+        <div id="language-options" hidden>
+          <button type="button" lang="ru" data-lang="ru" aria-pressed="true">Русский</button>
+          <button type="button" lang="en" data-lang="en" aria-pressed="false">English</button>
+          <button type="button" lang="hy" data-lang="hy" aria-pressed="false">Հայերեն</button>
         </div>
       </div>
-      <div class="hero-art">
-        <img src="assets/logo/main.png" alt="Tune Tots Music Laboratory">
-      </div>
-    </section>
-
-    <section class="marquee" aria-label="Tune Tots principles">
-      <div class="marquee-track">
-        <div class="marquee-group"><span>PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE ·</span></div>
-        <div class="marquee-group" aria-hidden="true"><span>PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE · PLAY · IMPROVISE · CREATE ·</span></div>
-      </div>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="section-number">01</div>
-      <div class="intro-grid">
-        <div class="intro-heading">
-          <p class="eyebrow">WHAT IS TUNE TOTS?</p>
-          <h2>Музыка<br><i>для всех!</i></h2>
+      <nav>
+        <a href="#about" data-key="nav0">Лаборатория</a>
+        <a href="#course" data-key="nav1">Курс</a>
+        <a href="#program" data-key="nav2">Программа</a>
+        <a href="made-by/" data-key="nav3">Продукты</a>
+        <a href="#contact" data-key="nav4">Записаться</a>
+      </nav>
+      <a class="brand" href="https://www.instagram.com/tunetots_lab/" target="_blank" rel="noopener" title="Instagram Tune Tots">
+        <img src="assets/logo/tune-tots-transparent.webp" alt="Tune Tots · Instagram" width="420" height="420">
+      </a>
+    </header>
+    <div class="mobile-menu-backdrop" aria-hidden="true"></div>
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true" inert="">
+      <p data-key="menu0">Меню / Tune Tots Lab</p>
+      <nav aria-label="Мобильная навигация" data-aria-label="menuLabel0">
+        <a href="#about"><span>01</span><b data-key="menu1">Лаборатория</b></a>
+        <a href="#course"><span>02</span><b data-key="menu2">Курс</b></a>
+        <a href="#program"><span>03</span><b data-key="menu3">Программа</b></a>
+        <a class="mobile-products-link" href="made-by/"><span>04</span><b data-key="menu4">Наши приложения</b></a>
+        <a href="#contact"><span>05</span><b data-key="menu5">Контакты</b></a>
+      </nav>
+      <small>PLAY · IMPROVISE · CREATE</small>
+    </aside>
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">MUSIC LABORATORY / DILIJAN</p>
+          <h1><span data-key="hero1">ИГРАЙ.</span><i data-key="hero2">ИМПРОВИЗИРУЙ.</i><span data-key="hero3">СОЗДАВАЙ.</span></h1>
+          <p class="hero-text" data-key="hero4">Tune Tots - детская музыкальная лаборатория, где дети не просто узнают, как устроена музыка, а сразу сочиняют, записывают и импровизируют.</p>
+          <div class="hero-actions">
+            <a class="button button-dark down-arrow" href="#course" data-key="hero5">СМОТРЕТЬ КУРС</a>
+            <a class="text-link brand-link arrow-right" href="#about" data-key="hero6">УЗНАТЬ О ЛАБОРАТОРИИ</a>
+          </div>
         </div>
-        <div class="big-copy">
-          <p>
+        <div class="hero-art">
+          <img src="assets/logo/main.webp" alt="Tune Tots Music Laboratory" fetchpriority="high" width="1120" height="1400">
+        </div>
+      </section>
+      <section class="marquee" aria-label="Tune Tots principles" data-aria-label="marqueeLabel0">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+        </div>
+      </section>
+      <section class="intro section" id="about">
+        <div class="section-number">01</div>
+        <div class="intro-grid">
+          <div class="intro-heading">
+            <p class="eyebrow">WHAT IS TUNE TOTS?</p>
+            <h2 data-key="about1">Музыка<br><i>для всех!</i></h2>
+          </div>
+          <div class="big-copy">
+            <p data-key="about2">
             В Tune Tots ребёнок не ждёт несколько лет, чтобы наконец начать
             создавать. Мы соединяем музыкальную теорию, технологии,
-            звукорежиссуру и игру — и превращаем знания в практику сразу.
+            звукорежиссуру и игру - и превращаем знания в практику сразу.
           </p>
-          <p>
-            Главная цель лаборатории — помочь детям полюбить музыку. Мы
+            <p data-key="about3">
+            Главная цель лаборатории - помочь детям полюбить музыку. Мы
             сочиняем, записываем, учимся внимательно слушать себя и других,
             работаем по одному и собираемся в команду. Из классического
             образования берём то, что действительно помогает понимать музыку,
             и тут же проверяем это на практике в Ableton Live.
           </p>
-          <p>
-            Новый ритм становится битом, интервалы — мелодией, а разговор о
+            <p data-key="about4">
+            Новый ритм становится битом, интервалы - мелодией, а разговор о
             записи звука заканчивается микрофоном в руках. Так ребёнок видит,
             зачем ему каждое новое знание, и довольно быстро может сказать:
-            «Это сделал я».
+            «Это сделал я».
           </p>
+          </div>
+          <figure class="intro-camp-photo">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00581-720.webp"><img src="assets/photos/lab-gallery/dsc00581.jpg" width="1200" height="1800" alt="Никола и ученики смеются во время эксперимента с музыкальными инструментами в летнем кэмпе" loading="eager" decoding="async" srcset="assets/photos/lab-gallery/dsc00581-720.webp 720w, assets/photos/lab-gallery/dsc00581.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" fetchpriority="low" data-alt="aboutImage0">
+          </picture>
+            <figcaption>TUNE TOTS LAB / HOSQ × APICIUS</figcaption>
+          </figure>
         </div>
-        <figure class="intro-camp-photo">
-          <img src="assets/photos/lab-gallery/dsc00581.jpg" width="1200" height="1800" alt="Никола и ученики смеются во время эксперимента с музыкальными инструментами в летнем кэмпе" loading="lazy" decoding="async">
-          <figcaption>TUNE TOTS LAB / HOSQ × APICIUS</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="manifesto">
-      <div class="manifesto-word">PLAY</div>
-      <div class="manifesto-word">IMPROVISE</div>
-      <div class="manifesto-word">CREATE</div>
-      <img class="manifesto-mascot" src="assets/mascot/miley-field-youth.png" alt="Miley записывает звуки природы" loading="lazy">
-    </section>
-
-    <section class="teacher section">
-      <div class="teacher-photo">
-        <img src="assets/photos/nikola.jpg" width="1350" height="1800" alt="Nikola Chen — Creator, Teacher, Composer" loading="lazy" decoding="async">
-      </div>
-      <div class="teacher-copy">
-        <p class="eyebrow">THE PERSON BEHIND THE LAB</p>
-        <h2>Никола Чен</h2>
-        <p class="lead">Композитор, саунд-дизайнер, мультиинструменталист, преподаватель и основатель Tune Tots Lab.</p>
-        <ul class="teacher-bio">
-          <li>Окончил <strong><em>Московскую государственную консерваторию им. П. И. Чайковского</em></strong> по классу кларнета и фортепиано.</li>
-          <li>Окончил курсы звукорежиссуры в школе <strong><em>МАСКЕЛИАДЕ</em></strong> и саунд-дизайна в школе <strong><em>MusicLab</em></strong>.</li>
-          <li>Преподавал кларнет в <strong><em>музыкальной школе им. А. Б. Гольденвейзера</em></strong> и курс звукорежиссуры для детей в <strong><em>музыкальной школе им. Н. П. Ракова</em></strong> в Москве.</li>
-          <li>Сотрудничает как композитор с <strong><em>Audi, Mercedes-Benz, McDonald’s, Skyeng, Playtronica</em></strong> и другими брендами.</li>
-          <li>Музыка Николы звучала на <strong><em>Неделе моды в Копенгагене</em></strong> и вошла в саундтрек театральной постановки на <strong><em>Бродвее в Нью-Йорке</em></strong>.</li>
-          <li>Куратор экспериментальной сцены фестиваля <strong><em>DiliRock</em></strong> в Дилижане. Постоянный участник лаборатории <strong><em>HOSQ</em></strong>.</li>
-          <li>Лауреат I премии <strong><em>Международного конкурса имени Яна Сибелиуса</em></strong> в Финляндии.</li>
-          <li>Участник событий <strong><em>Resonance Moscow, M-Division</em></strong> и трёх <strong><em>Московских биеннале современного искусства</em></strong>.</li>
-        </ul>
-        <a class="button button-purple external-arrow" href="http://nikolachen.tilda.ws/" target="_blank" rel="noopener">ПОРТФОЛИО НИКОЛЫ</a>
-      </div>
-    </section>
-
-    <section class="program section" id="program">
-      <div class="section-number">03</div>
-      <div class="program-head">
-        <p class="eyebrow">INSIDE THE LAB</p>
-        <h2>Что происходит<br>внутри лаборатории?</h2>
-        <p class="program-intro">На занятиях мы много делаем руками и ушами: записываем звуки, собираем ритмы, пробуем эффекты, спорим о том, что звучит лучше, и учимся объяснять свой выбор. Теория появляется именно тогда, когда она нужна для следующего шага — поэтому не висит в воздухе и хорошо запоминается.</p>
-        <div class="program-steps" aria-label="Этапы занятия"><span>СЛУШАЕМ</span><b class="brand-arrow arrow-right" aria-hidden="true"></b><span>ПРОБУЕМ</span><b class="brand-arrow arrow-right" aria-hidden="true"></b><span>СОЧИНЯЕМ</span></div>
-      </div>
-
-      <div class="lab-gallery" aria-label="Фотографии занятий Tune Tots">
-        <figure class="gallery-card gallery-wide reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00612.jpg" alt="Групповое занятие Tune Tots за музыкальным столом" loading="lazy"><figcaption>Обсуждаем идею всей группой</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00724.jpg" alt="Звуковая прогулка с учениками Tune Tots" loading="lazy"><figcaption>Идём на охоту за звуками</figcaption></figure>
-        <figure class="gallery-card gallery-wide reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00770.jpg" alt="Дети создают музыкальные инструменты с Никола Ченом" loading="lazy"><figcaption>Собираем необычные инструменты</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00581.jpg" alt="Весёлый музыкальный эксперимент на занятии" loading="lazy"><figcaption>Проверяем идеи — иногда очень громко</figcaption></figure>
-        <figure class="gallery-card gallery-landscape reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00533.jpg" alt="Никола объясняет принцип музыкального эксперимента" loading="lazy"><figcaption>Разбираемся, почему это звучит</figcaption></figure>
-        <figure class="gallery-card gallery-detail reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00774.jpg" alt="Провода и сенсоры Playtronica в руках учеников" loading="lazy"><figcaption>Соединяем предметы со звуком</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00579.jpg" alt="Ученики экспериментируют со звуком" loading="lazy"><figcaption>Слушаем не только себя</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00610.jpg" alt="Группа Tune Tots во время общего занятия" loading="lazy"><figcaption>Решаем вместе, что будет в треке</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00594.jpg" alt="Ученица создаёт звук с помощью сенсора" loading="lazy"><figcaption>Ищем собственный способ сыграть</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00509.jpg" alt="Ученик работает с электронным музыкальным устройством" loading="lazy"><figcaption>От любопытства — к новому тембру</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00690.jpg" alt="Ученица Tune Tots рядом с музыкальным оборудованием" loading="lazy"><figcaption>Учимся доверять своему слуху</figcaption></figure>
-        <figure class="gallery-card gallery-portrait reveal-on-scroll"><img src="assets/photos/lab-gallery/dsc00596.jpg" alt="Ученица экспериментирует с музыкальным сенсором" loading="lazy"><figcaption>И превращаем эксперимент в музыку</figcaption></figure>
-      </div>
-      <p class="gallery-footnote">На занятиях дети знакомятся с музыкой с разных сторон: сочиняют, записывают, играют, разбираются в ритме, мелодии и звуке. <b>Всё происходит через игру и живой эксперимент — поэтому ребёнок не устаёт «учиться музыке», а с удовольствием возвращается к ней и хочет придумать ещё.</b></p>
-    </section>
-
-    <section class="playtronica section">
-      <div class="playtronica-image">
-        <img src="assets/photos/playtronica.jpg" alt="Nikola Chen играет на фруктах и овощах с Playtronica" loading="lazy">
-      </div>
-      <div class="playtronica-copy">
+      </section>
+      <section class="teacher section" id="nikola">
+        <div class="section-number">02</div>
+        <div class="teacher-photo">
+          <img src="assets/photos/nikola.jpg" width="1350" height="1800" alt="Nikola Chen - Creator, Teacher, Composer" loading="lazy" decoding="async" data-alt="teacherImage0">
+        </div>
+        <div class="teacher-copy">
+          <p class="eyebrow">THE PERSON BEHIND THE LAB</p>
+          <h2 data-key="teacher1">Никола Чен</h2>
+          <p class="lead" data-key="teacher2">Композитор, саунд-дизайнер, мультиинструменталист, преподаватель и основатель Tune Tots Lab.</p>
+          <ul class="teacher-bio">
+            <li data-key="teacher3">Окончил <strong><em>Московскую государственную консерваторию им. П. И. Чайковского</em></strong> по классу кларнета и фортепиано.</li>
+            <li data-key="teacher4">Окончил курсы звукорежиссуры в школе <strong><em>МАСКЕЛИАДЕ</em></strong> и саунд-дизайна в школе <strong><em>MusicLab</em></strong>.</li>
+            <li data-key="teacher5">Преподавал кларнет в <strong><em>музыкальной школе им. А. Б. Гольденвейзера</em></strong> и курс звукорежиссуры для детей в <strong><em>музыкальной школе им. Н. П. Ракова</em></strong> в Москве.</li>
+            <li data-key="teacher6">Сотрудничает как композитор с <strong><em>Audi, Mercedes-Benz, McDonald’s, Skyeng, Playtronica</em></strong> и другими брендами.</li>
+            <li data-key="teacher7">Музыка Николы звучала на <strong><em>Неделе моды в Копенгагене</em></strong> и вошла в саундтрек театральной постановки на <strong><em>Бродвее в Нью-Йорке</em></strong>.</li>
+            <li data-key="teacher8">Куратор экспериментальной сцены фестиваля <strong><em>DiliRock</em></strong> в Дилижане. Постоянный участник лаборатории <strong><em>HOSQ</em></strong>.</li>
+            <li data-key="teacher9">Лауреат I премии <strong><em>Международного конкурса имени Яна Сибелиуса</em></strong> в Финляндии.</li>
+            <li data-key="teacher10">Участник событий <strong><em>Resonance Moscow, M-Division</em></strong> и трёх <strong><em>Московских биеннале современного искусства</em></strong>.</li>
+          </ul>
+          <a class="button button-purple external-arrow" href="https://nikolachen.tilda.ws/" target="_blank" rel="noopener" data-key="teacher11">ПОРТФОЛИО НИКОЛЫ</a>
+        </div>
+      </section>
+      <section class="program section" id="program">
+        <div class="section-number">03</div>
+        <div class="program-head">
+          <p class="eyebrow">INSIDE THE LAB</p>
+          <h2 data-key="program1">Что происходит<br>внутри лаборатории?</h2>
+          <p class="program-intro" data-key="program2">На занятиях мы много делаем руками и ушами: записываем звуки, собираем ритмы, пробуем эффекты, спорим о том, что звучит лучше, и учимся объяснять свой выбор. Теорию сразу применяем на практике. Например, когда знакомимся с интервалами, меняем одну ноту в своей мелодии и слушаем, как меняется её настроение.</p>
+          <div class="program-steps" aria-label="Этапы занятия" data-aria-label="programLabel0">
+            <span data-key="program3">СЛУШАЕМ</span>
+            <b class="brand-arrow arrow-right" aria-hidden="true"></b>
+            <span data-key="program4">ПРОБУЕМ</span>
+            <b class="brand-arrow arrow-right" aria-hidden="true"></b>
+            <span data-key="program5">СОЧИНЯЕМ</span>
+          </div>
+        </div>
+        <p class="swipe brand-link arrow-right" data-key="program6">Листайте фото</p>
+        <div class="lab-gallery" id="gallery" aria-label="Фотографии занятий Tune Tots" tabindex="0" data-aria-label="programLabel1">
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00612-720.webp"><img src="assets/photos/lab-gallery/dsc00612.jpg" alt="Групповое занятие Tune Tots за музыкальным столом" loading="eager" width="1800" height="1200" decoding="async" srcset="assets/photos/lab-gallery/dsc00612-720.webp 720w, assets/photos/lab-gallery/dsc00612.jpg 1800w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" fetchpriority="low" data-alt="programImage0"></picture>
+            <figcaption data-key="program7">Обсуждаем идею всей группой</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00724-720.webp"><img src="assets/photos/lab-gallery/dsc00724.jpg" alt="Звуковая прогулка с учениками Tune Tots" loading="eager" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00724-720.webp 720w, assets/photos/lab-gallery/dsc00724.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" fetchpriority="low" data-alt="programImage1"></picture>
+            <figcaption data-key="program8">Идём на охоту за звуками</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00770-720.webp"><img src="assets/photos/lab-gallery/dsc00770.jpg" alt="Дети создают музыкальные инструменты с Николой Ченом" loading="eager" width="1800" height="1200" decoding="async" srcset="assets/photos/lab-gallery/dsc00770-720.webp 720w, assets/photos/lab-gallery/dsc00770.jpg 1800w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" fetchpriority="low" data-alt="programImage2"></picture>
+            <figcaption data-key="program9">Собираем необычные инструменты</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00581-720.webp"><img src="assets/photos/lab-gallery/dsc00581.jpg" alt="Весёлый музыкальный эксперимент на занятии" loading="eager" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00581-720.webp 720w, assets/photos/lab-gallery/dsc00581.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage3"></picture>
+            <figcaption data-key="program10">Проверяем идеи - иногда очень громко</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00533-720.webp"><img src="assets/photos/lab-gallery/dsc00533.jpg" alt="Никола объясняет принцип музыкального эксперимента" loading="lazy" width="1800" height="1200" decoding="async" srcset="assets/photos/lab-gallery/dsc00533-720.webp 720w, assets/photos/lab-gallery/dsc00533.jpg 1800w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage4"></picture>
+            <figcaption data-key="program11">Разбираемся, почему это звучит</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00774-720.webp"><img src="assets/photos/lab-gallery/dsc00774.jpg" alt="Провода и сенсоры Playtronica в руках учеников" loading="lazy" width="1800" height="1200" decoding="async" srcset="assets/photos/lab-gallery/dsc00774-720.webp 720w, assets/photos/lab-gallery/dsc00774.jpg 1800w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage5"></picture>
+            <figcaption data-key="program12">Соединяем предметы со звуком</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00579-720.webp"><img src="assets/photos/lab-gallery/dsc00579.jpg" alt="Ученики экспериментируют со звуком" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00579-720.webp 720w, assets/photos/lab-gallery/dsc00579.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage6"></picture>
+            <figcaption data-key="program13">Слушаем не только себя</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00610-720.webp"><img src="assets/photos/lab-gallery/dsc00610.jpg" alt="Группа Tune Tots во время общего занятия" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00610-720.webp 720w, assets/photos/lab-gallery/dsc00610.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage7"></picture>
+            <figcaption data-key="program14">Решаем вместе, что будет в треке</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00594-720.webp"><img src="assets/photos/lab-gallery/dsc00594.jpg" alt="Ученица создаёт звук с помощью сенсора" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00594-720.webp 720w, assets/photos/lab-gallery/dsc00594.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage8"></picture>
+            <figcaption data-key="program15">Ищем собственный способ сыграть</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00509-720.webp"><img src="assets/photos/lab-gallery/dsc00509.jpg" alt="Ученик работает с электронным музыкальным устройством" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00509-720.webp 720w, assets/photos/lab-gallery/dsc00509.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage9"></picture>
+            <figcaption data-key="program16">От любопытства - к новому тембру</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00690-720.webp"><img src="assets/photos/lab-gallery/dsc00690.jpg" alt="Ученица Tune Tots рядом с музыкальным оборудованием" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00690-720.webp 720w, assets/photos/lab-gallery/dsc00690.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage10"></picture>
+            <figcaption data-key="program17">Учимся доверять своему слуху</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00596-720.webp"><img src="assets/photos/lab-gallery/dsc00596.jpg" alt="Ученица экспериментирует с музыкальным сенсором" loading="lazy" width="1200" height="1800" decoding="async" srcset="assets/photos/lab-gallery/dsc00596-720.webp 720w, assets/photos/lab-gallery/dsc00596.jpg 1200w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="programImage11"></picture>
+            <figcaption data-key="program18">И превращаем эксперимент в музыку</figcaption>
+          </figure>
+        </div>
+        <p class="gallery-footnote" data-key="program19">На занятиях дети знакомятся с музыкой с разных сторон: сочиняют, записывают, играют, разбираются в ритме, мелодии и звуке. <b>Всё происходит через игру и живой эксперимент - поэтому ребёнок не устаёт «учиться музыке», а с удовольствием возвращается к ней и хочет придумать ещё.</b></p>
+      </section>
+      <section class="playtronica section" id="playtronica">
+        <div class="section-number">04</div>
         <p class="eyebrow">PLAYTRONICA × TUNE TOTS</p>
-        <h2>Что, если яблоко<br>может стать<br><i>инструментом?</i></h2>
-        <p>
+        <div class="playtronica-image">
+          <img src="assets/photos/playtronica.jpg" alt="Nikola Chen играет на фруктах и овощах с Playtronica" loading="lazy" width="1200" height="1600" data-alt="playtronicaImage0">
+        </div>
+        <div class="playtronica-copy">
+          <div class="partner-logos">
+            <img src="assets/logo/playtronica.png" width="378" height="196" alt="Playtronica">
+            <span>×</span>
+            <img src="assets/logo/tune-tots-transparent.webp" width="420" height="420" alt="Tune Tots">
+          </div>
+          <h2 data-key="playtronica0">Что, если яблоко<br>может стать<br><i>инструментом?</i></h2>
+          <p data-key="playtronica1">
           <strong>Наша лаборатория сотрудничает с компанией Playtronica, которая создаёт инновационные музыкальные инструменты.</strong> Их устройства превращают прикосновения к проводящим предметам в звук. Яблоко, растение или обычная ложка могут стать частью музыкальной композиции.
         </p>
-        <p>
+          <p data-key="playtronica2">
           На занятиях мы исследуем, как работают сенсоры, создаём собственные звуковые установки, экспериментируем с тембрами и используем Playtronica в коллективной импровизации и выступлениях. Дети сразу слышат связь между жестом, предметом и звуком.
         </p>
-      </div>
-    </section>
-
-    <section class="made-at-lab section" id="made-at-lab" aria-labelledby="made-at-lab-heading">
-      <div class="made-at-lab-copy">
-        <p class="eyebrow">СДЕЛАНО ВМЕСТЕ / TUNE TOTS LAB</p>
-        <h2 id="made-at-lab-heading">Создано в<br><i>Tune Tots Lab.</i></h2>
-        <p class="made-at-lab-lead">Наши приложения мы придумываем и создаём в рамках <strong>Tune Tots Lab вместе с учениками и студентами нашей лаборатории.</strong></p>
-        <p>Идеи рождаются на занятиях, проходят проверку в музыкальных экспериментах и становятся рабочими инструментами. Мы вместе слушаем, пробуем, обсуждаем и дорабатываем их.</p>
-        <a class="button button-dark brand-link arrow-right" href="made-by/#products">СМОТРЕТЬ ВСЕ ПРОДУКТЫ</a>
-      </div>
-      <div class="made-at-lab-art">
-        <img src="assets/products/made-by/miley-lab-v1-optimized.png" width="1200" height="800" alt="Miley экспериментирует со звуком в музыкальной лаборатории" loading="lazy" decoding="async">
-      </div>
-      <nav class="lab-product-strip" aria-label="Приложения Tune Tots Lab"><a class="lab-product-badge lab-brand-field" href="made-by/#field" aria-label="FIELD — подробнее"><img src="assets/products/field/brand/field-wordmark-grass-optimized.png" alt="" loading="lazy" decoding="async"><span>FIELD<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-chenpler" href="made-by/#chenpler" aria-label="CHENPLER — подробнее"><img src="assets/products/catalogue/chenpler-logo.webp" alt="" loading="lazy" decoding="async"><span>CHENPLER<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-metronome" href="made-by/#metronome" aria-label="METRONOME+ — подробнее"><img src="assets/products/catalogue/metronome-logo.webp" alt="" loading="lazy" decoding="async"><span>METRONOME+<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-vocablik" href="made-by/#vocablik" aria-label="VocAblik — подробнее"><img src="assets/products/catalogue/vocablik-logo.webp" alt="" loading="lazy" decoding="async"><span>VocAblik<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-echo" href="made-by/#echo-bungalow" aria-label="ECHO BUNGALOW — подробнее"><img src="assets/products/catalogue-v5/echo-bungalow-one-character.png" alt="" loading="lazy" decoding="async"><span>ECHO BUNGALOW<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-gunk" href="made-by/#gunk-punk" aria-label="GUNK PUNK — подробнее"><img src="assets/products/catalogue-v5/gunk-punk-original-no-dots.png" alt="" loading="lazy" decoding="async"><span>GUNK PUNK<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-vjam" href="made-by/#vjam" aria-label="VJam — подробнее"><img src="assets/products/catalogue-v2/vjam-real-logo.webp" alt="" loading="lazy" decoding="async"><span>VJam<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a><a class="lab-product-badge lab-brand-coil" href="made-by/#coil-it" aria-label="COIL IT — подробнее"><img src="assets/products/catalogue-v4/coil-transparent-wordmark.webp" alt="" loading="lazy" decoding="async"><span>COIL IT<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a></nav>
-    </section>
-
-    <section class="section philosophy">
-      <div class="section-number">04</div>
-      <div class="philosophy-grid">
-        <div>
-          <p class="eyebrow">MORE THAN MUSIC</p>
-          <h2>Музыка учит<br><i>слышать друг друга.</i></h2>
-          <figure class="philosophy-camp-photo"><img src="assets/photos/lab-gallery/dsc00770.jpg" width="1800" height="1200" alt="Участники Tune Tots вместе исследуют звучание предметов в Apicius" loading="lazy" decoding="async"><figcaption>TUNE TOTS LAB / HOSQ × APICIUS</figcaption></figure>
+          <a class="button button-dark external-arrow" target="_blank" rel="noopener" href="https://shop.playtronica.com/">Playtronica</a>
         </div>
-        <div class="philosophy-list">
-          <div><span>01</span><p><b>Соло и команда.</b><br>Ребёнок учится предлагать свою идею, но также оставлять место для идей других. Хороший общий трек начинается с внимательного слушания.</p></div>
-          <div><span>02</span><p><b>Теория, у которой есть работа.</b><br>Мы не заучиваем определение ритма или интервала ради определения. Новое знание сразу становится битом, мелодией или частью аранжировки.</p></div>
-          <div><span>03</span><p><b>Ошибка — это материал.</b><br>Неожиданный звук не обязан быть «неправильным». Его можно переслушать, изменить и превратить в самое интересное место композиции.</p></div>
-          <div><span>04</span><p><b>Музыка остаётся с ребёнком.</b><br>Не каждый станет профессиональным музыкантом — и это нормально. Нам важно, чтобы творчество осталось способом думать, чувствовать и говорить о себе.</p></div>
+      </section>
+      <section class="made-at-lab section" id="made-at-lab" aria-labelledby="made-at-lab-heading">
+        <div class="section-number">05</div>
+        <div class="made-at-lab-copy">
+          <p class="eyebrow" data-key="made-at-lab0">СДЕЛАНО ВМЕСТЕ / TUNE TOTS LAB</p>
+          <h2 id="made-at-lab-heading" data-key="made-at-lab1">Создано в<br><i>Tune Tots Lab.</i></h2>
+          <p class="made-at-lab-lead" data-key="made-at-lab2">Наши приложения мы придумываем и создаём в рамках <strong>Tune Tots Lab вместе с учениками и студентами нашей лаборатории.</strong></p>
+          <p data-key="made-at-lab3">Идеи рождаются на занятиях, проходят проверку в музыкальных экспериментах и становятся рабочими инструментами. Мы вместе слушаем, пробуем, обсуждаем и дорабатываем их.</p>
+          <a class="button button-dark brand-link arrow-right" href="made-by/#products" data-key="made-at-lab4">СМОТРЕТЬ ВСЕ ПРОДУКТЫ</a>
         </div>
+        <div class="made-at-lab-art">
+          <img src="assets/products/made-by/miley-lab-v1-optimized.webp" width="1200" height="800" alt="" loading="lazy" decoding="async">
+        </div>
+        <nav class="lab-product-strip" aria-label="Приложения Tune Tots Lab" data-aria-label="made-at-labLabel0">
+          <a class="lab-product-badge lab-brand-field" href="made-by/#field"><img src="assets/products/field/brand/field-wordmark-grass-optimized.webp" alt="" loading="lazy" decoding="async" width="900" height="374"><span>FIELD<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-chenpler" href="made-by/#chenpler"><img src="assets/products/catalogue/chenpler-logo.webp" alt="" loading="lazy" decoding="async" width="1000" height="334"><span>CHENPLER<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-metronome" href="made-by/#metronome"><img src="assets/products/catalogue/metronome-logo.webp" alt="" loading="lazy" decoding="async" width="1000" height="333"><span>METRONOME+<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-vocablik" href="made-by/#vocablik"><img src="assets/products/catalogue/vocablik-logo.webp" alt="" loading="lazy" decoding="async" width="832" height="412"><span>VocAblik<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-echo" href="made-by/#echo-bungalow"><img src="assets/products/catalogue-v5/echo-bungalow-one-character.webp" alt="" loading="lazy" decoding="async" width="1000" height="414"><span>ECHO BUNGALOW<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-gunk" href="made-by/#gunk-punk"><img src="assets/products/catalogue-v5/gunk-punk-original-no-dots.webp" alt="" loading="lazy" decoding="async" width="1000" height="500"><span>GUNK PUNK<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-vjam" href="made-by/#vjam"><img src="assets/products/vjam/rave.webp" alt="" loading="lazy" decoding="async" width="1200" height="899"><span>VJam<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+          <a class="lab-product-badge lab-brand-coil" href="made-by/#coil-it"><img src="assets/products/catalogue-v4/coil-transparent-wordmark.webp" alt="" loading="lazy" decoding="async" width="690" height="154"><span>COIL IT<b class="brand-arrow arrow-right" aria-hidden="true"></b></span></a>
+        </nav>
+      </section>
+      <section class="section philosophy" id="community">
+        <div class="section-number">06</div>
+        <div class="philosophy-grid">
+          <div>
+            <p class="eyebrow">MORE THAN MUSIC</p>
+            <h2 data-key="section1">Музыка учит<br><i>слышать друг друга.</i></h2>
+            <figure class="philosophy-camp-photo">
+              <picture><source media="(max-width:600px)" srcset="assets/photos/lab-gallery/dsc00770-720.webp"><img src="assets/photos/lab-gallery/dsc00770.jpg" width="1800" height="1200" alt="Участники Tune Tots вместе исследуют звучание предметов в Apicius" loading="lazy" decoding="async" srcset="assets/photos/lab-gallery/dsc00770-720.webp 720w, assets/photos/lab-gallery/dsc00770.jpg 1800w" sizes="(max-width: 600px) 76vw, (max-width: 900px) 88vw, 42vw" data-alt="sectionImage0"></picture>
+              <figcaption>TUNE TOTS LAB / HOSQ × APICIUS</figcaption>
+            </figure>
+          </div>
+          <div class="philosophy-list">
+            <div>
+              <span>01</span>
+              <p data-key="section2"><b>Можно сначала просто послушать.</b><br>Кто-то с порога показывает свой трек, а кому-то нужно время, чтобы освоиться. Мы никого не торопим и не просим играть перед всеми, пока ребёнок сам этого не захочет.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <p data-key="section3"><b>«А как ты это сделал?»</b><br>«Вот это бас! Включи ещё раз!» Иногда мы по несколько раз слушаем один и тот же кусочек трека, а потом автор показывает всей группе, как у него получился такой звук.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <p data-key="section4"><b>Помогаем друг другу.</b><br>Если мелодия никак не складывается, можно позвать ребят и вместе попробовать несколько вариантов. Какой из них оставить в треке, решает автор.</p>
+            </div>
+            <div>
+              <span>04</span>
+              <p data-key="section5"><b>«Давай запишем вместе!»</b><br>Кто-то приносит на занятие бит, кто-то подбирает к нему мелодию на клавишах. Так рождаются совместные треки. А на репетициях учимся играть так, чтобы было слышно каждого.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="result section" id="workshops">
+        <a class="result-stamp" aria-label="Посмотреть все восемь занятий" href="#lessons" data-aria-label="resultLabel0">
+        <strong>8</strong><small data-key="result0">ЗАНЯТИЙ</small>
+      </a>
+        <div class="result-copy">
+          <h2 data-key="result1">Восемь встреч.<br><i>Море музыки.</i></h2>
+          <p data-key="result2"><strong>8 занятий по 2 часа.</strong> У каждого ребёнка как минимум один свой трек.</p>
+        </div>
+        <img class="result-mascot" src="assets/mascot/miley-studio.webp" alt="" loading="lazy" width="460" height="719">
+        <ol class="result-lessons" aria-label="Восемь этапов курса" id="lessons" data-aria-label="resultLabel1">
+          <li><small>01</small><h3 data-key="result3">Первая запись</h3><p data-key="result4"><strong>Микрофон и аудиоинтерфейс</strong>. Запись звуков улицы.</p></li>
+          <li><small>02</small><h3 data-key="result5">Свой сэмпл</h3><p data-key="result6">В <strong>Simpler</strong> обрезаем сэмпл, меняем высоту тона и включаем реверс.</p></li>
+          <li><small>03</small><h3 data-key="result7">Пульс и ритм</h3><p data-key="result8">В <strong>Drum Rack</strong> собираем бит на четыре такта. Расставляем акценты.</p></li>
+          <li><small>04</small><h3 data-key="result9">Ноты и мелодия</h3><p data-key="result10">Пишем мелодию в <strong>MIDI-клипе</strong>. Меняем интервалы и длину нот.</p></li>
+          <li><small>05</small><h3 data-key="result11">Тембр и эффекты</h3><p data-key="result12">Меняем тембр <strong>эквалайзером</strong>. Пробуем <strong>Delay</strong> и <strong>Reverb</strong>.</p></li>
+          <li><small>06</small><h3 data-key="result13">Из петли в трек</h3><p data-key="result14">Вступление и переходы. <strong>Громкость и панорама</strong> каждой партии.</p></li>
+          <li><small>07</small><h3 data-key="result15">Репетиция</h3><p data-key="result16">Подключаем яблоко и ложку к <strong>Playtronica</strong> и играем свои партии.</p></li>
+          <li><small>08</small><h3 data-key="result17">Наши треки</h3><p data-key="result18">Обсуждаем треки. Последние правки и <strong>экспорт из Ableton Live</strong>.</p></li>
+        </ol>
+      </section>
+      <section class="section course course-late" id="course">
+        <div class="section-number">07</div>
+        <div class="course-head">
+          <div>
+            <p class="eyebrow">THE COURSE</p>
+            <h2 data-key="course1">Стоимость<br><i>курса:</i></h2>
+          </div>
+          <div class="course-price">
+            <span data-key="course2">Полный курс · 8 занятий</span>
+            <strong>56 000 ֏</strong>
+            <b data-key="saving">Экономия 8 000 ֏</b>
+          </div>
+        </div>
+        <div class="course-facts">
+          <div>
+            <strong>08</strong>
+            <span data-key="course3">занятий</span>
+          </div>
+          <div>
+            <strong data-key="course4">2 ч</strong>
+            <span data-key="course5">каждое занятие</span>
+          </div>
+          <div>
+            <strong>2×</strong>
+            <span data-key="course6">в неделю</span>
+          </div>
+          <div>
+            <strong>8 000 ֏</strong>
+            <span data-key="course7">одно занятие</span>
+          </div>
+        </div>
+        <div class="course-description">
+          <p data-key="course8">За восемь встреч ребёнок научится записывать звук, работать с ритмом и мелодией, пользоваться Ableton Live, эффектами и основными инструментами звукорежиссуры. Всё это не отдельными упражнениями, а внутри собственного музыкального проекта.</p>
+          <p data-key="course9">Для занятий нужны ноутбук, наушники и желание пробовать. С остальным разберёмся вместе.</p>
+        </div>
+        <a class="button button-yellow external-arrow" href="https://www.instagram.com/tunetots_lab/" target="_blank" rel="noopener" data-key="course10">ХОЧУ НА КУРС</a>
+      </section>
+      <section class="performance section" id="performance" aria-labelledby="performance-heading">
+        <div class="performance-head">
+          <div>
+            <p class="eyebrow">TUNE TOTS / LIVE PERFORMANCE</p>
+            <h2 id="performance-heading" data-key="performance1">Ваш ребёнок<br><i>на сцене!</i></h2>
+          </div>
+          <div class="performance-copy">
+            <p data-key="performance2">После курса мы организуем для ребят выступление на концерте, фестивале или городском мероприятии. Вместе выбираем треки, распределяем партии и репетируем.</p>
+            <p data-key="performance3">Ребята выходят на сцену в составе электронного оркестра Tune Tots и играют для зрителей <strong>музыку, которую сами сочинили за восемь занятий.</strong></p>
+          </div>
+        </div>
+        <div class="performance-gallery" aria-label="Выступления ансамбля Tune Tots" data-aria-label="performanceLabel0">
+          <figure>
+            <img src="assets/photos/performance/performance-1.webp" width="1100" height="733" alt="Участники Tune Tots готовят концертную программу за пультом" loading="lazy" decoding="async" data-alt="performanceImage0">
+            <figcaption data-key="performance4">Готовим программу</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/photos/performance/performance-2.webp" width="1100" height="733" alt="Дети играют на виниле и работают с пультом" loading="lazy" decoding="async" data-alt="performanceImage1">
+            <figcaption data-key="performance5">Играем на виниле</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/photos/performance/performance-3.webp" width="1100" height="733" alt="Электронный ансамбль Tune Tots выступает перед зрителями" loading="lazy" decoding="async" data-alt="performanceImage2">
+            <figcaption data-key="performance6">Выступаем вместе</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="cta" id="contact">
+        <div class="cta-top">
+          <p class="eyebrow">READY TO PLAY?</p>
+          <span>© 2026</span>
+        </div>
+        <h2 data-key="contact1">Давай<br><i>создавать.</i></h2>
+        <p data-key="contact2">Напишите нам, чтобы узнать ближайшую дату набора и записать ребёнка.</p>
+        <div class="contact-actions">
+          <a class="button button-dark external-arrow" href="https://t.me/tunetots" target="_blank" rel="noopener">TELEGRAM TUNE TOTS</a>
+          <a class="button button-green external-arrow" href="https://www.instagram.com/tunetots_lab/" target="_blank" rel="noopener">INSTAGRAM TUNE TOTS</a>
+          <a class="button button-pink external-arrow" href="mailto:tunetotslab@gmail.com" data-key="contact3">НАПИСАТЬ EMAIL</a>
+          <a class="button button-blue external-arrow" href="https://t.me/nikolachenmusic" target="_blank" rel="noopener" data-key="contact4">НАПИСАТЬ НИКОЛЕ</a>
+        </div>
+        <div class="qr-block">
+          <div>
+            <p class="eyebrow">STAY TUNED</p>
+            <h3 data-key="contact6">Telegram<br>и Instagram</h3>
+            <p data-key="contact7">Новости лаборатории, анонсы наборов и музыка из наших экспериментов.</p>
+          </div>
+          <img src="assets/contact/qr.png" alt="QR-коды Tune Tots Lab для Telegram и Instagram" loading="lazy" width="1600" height="900" data-alt="contactImage0">
+        </div>
+        <img class="cta-peek" src="assets/mascot/miley-keytar-peek.webp" alt="" loading="lazy" width="760" height="1140">
+      </section>
+      <section class="catalogue-end section" id="catalogue-end">
+        <p class="eyebrow">MADE BY TUNE TOTS LAB</p>
+        <h2>Play. Improvise. <i>Create.</i></h2>
+        <a class="button button-dark brand-link arrow-right" href="made-by/#products" data-key="catalogue-end0">К списку продуктов</a>
+      </section>
+    </main>
+    <footer>
+      <img class="footer-logo" src="assets/logo/tune-tots-transparent.webp" alt="Tune Tots" width="420" height="420">
+      <a href="mailto:tunetotslab@gmail.com">tunetotslab@gmail.com</a>
+      <div class="footer-links">
+        <a href="https://t.me/tunetots" target="_blank" class="brand-link arrow-up-right" rel="noopener">Telegram</a>
+        <a href="https://www.instagram.com/tunetots_lab/" target="_blank" class="brand-link arrow-up-right" rel="noopener">Instagram</a>
       </div>
-    </section>
-
-    <section class="result section">
-      <button class="result-stamp" type="button" aria-label="Восемь занятий">
-        <strong>8</strong><small>ЗАНЯТИЙ</small>
-      </button>
-      <div class="result-copy"><h2>Восемь встреч.<br><i>Один настоящий трек.</i></h2><p><strong>8 занятий по 2 часа.</strong> Каждый урок становится новым этапом работы над собственной композицией. К концу курса дети собирают готовый трек и репетируют музыкальную программу вместе.</p></div>
-      <img class="result-mascot" src="assets/mascot/miley-studio.png" alt="Miley в студии Tune Tots" loading="lazy">
-      <ol class="result-lessons" aria-label="Восемь этапов курса"><li><small>01</small><h3>Основы звука</h3><p>Знакомимся со звуком, учимся работать с микрофоном и диктофоном. Записываем звуки на прогулке и в студии.</p></li><li><small>02</small><h3>Сэмплирование</h3><p>Вырезаем фрагменты записи, собираем четыре такта в Ableton Live.</p></li><li><small>03</small><h3>Ритм</h3><p>Считаем доли, ставим акценты и паузы, программируем свой бит.</p></li><li><small>04</small><h3>Мелодия</h3><p>Разбираем интервалы, рисуем MIDI-ноты и меняем длительность.</p></li><li><small>05</small><h3>Тембр и эффекты</h3><p>Меняем звук фильтром, сравниваем эхо с реверберацией.</p></li><li><small>06</small><h3>Аранжировка</h3><p>Пишем вступление и переходы, выстраиваем баланс партий.</p></li><li><small>07</small><h3>Репетиция</h3><p>Распределяем партии в ансамбле, играем на Playtronica.</p></li><li><small>08</small><h3>Готовый трек</h3><p>Слушаем треки друг друга, доводим их до финала и выступаем с готовой программой.</p></li></ol>
-    </section>
-
-    <section class="section course course-late" id="course">
-      <div class="section-number">05</div>
-      <div class="course-head">
-        <div><p class="eyebrow">THE COURSE</p><h2>От первого звука<br>до собственного трека.</h2></div>
-        <div class="course-price"><strong>56 000 ֏</strong><span>полный курс · экономия 8 000 ֏</span></div>
-      </div>
-      <div class="course-facts">
-        <div><strong>08</strong><span>занятий</span></div><div><strong>02h</strong><span>каждое занятие</span></div><div><strong>2×</strong><span>в неделю</span></div><div><strong>8 000 ֏</strong><span>одно занятие</span></div>
-      </div>
-      <div class="course-description"><p>За восемь встреч ребёнок научится записывать звук, работать с ритмом и мелодией, пользоваться Ableton Live, эффектами и основными инструментами звукорежиссуры. Всё это не отдельными упражнениями, а внутри собственного музыкального проекта.</p><p>Финал курса — готовый трек и коллективное выступление в электронном оркестре Tune Tots с устройствами Playtronica. Нужны ноутбук, наушники и желание пробовать; с остальным разберёмся вместе.</p></div>
-      <a class="button button-yellow external-arrow" href="https://instagram.com/tunetots_lab" target="_blank" rel="noopener">ХОЧУ НА КУРС</a>
-    </section>
-
-    <section class="performance section" id="performance" aria-labelledby="performance-heading">
-      <div class="performance-head">
-        <div><p class="eyebrow">TUNE TOTS / LIVE PERFORMANCE</p><h2 id="performance-heading">Ваш ребёнок<br><i>на сцене!</i></h2></div>
-        <div class="performance-copy"><p>После курса ваш ребёнок может играть в ансамбле Tune Tots, собрать собственную программу и исполнить свои треки на концерте, фестивале или городском мероприятии.</p><p>Ребята выходят на сцену в составе электронного оркестра Tune Tots и играют для зрителей <strong>музыку, которую сами сочинили за восемь занятий.</strong></p></div>
-      </div>
-      <div class="performance-gallery" aria-label="Выступления ансамбля Tune Tots">
-        <figure><img src="assets/photos/performance/performance-1.webp" width="1100" height="733" alt="Участники Tune Tots готовят концертную программу за пультом" loading="lazy" decoding="async"><figcaption>Готовим программу</figcaption></figure>
-        <figure><img src="assets/photos/performance/performance-2.webp" width="1100" height="733" alt="Дети играют на виниле и работают с пультом" loading="lazy" decoding="async"><figcaption>Играем на виниле</figcaption></figure>
-        <figure><img src="assets/photos/performance/performance-3.webp" width="1100" height="733" alt="Электронный ансамбль Tune Tots выступает перед зрителями" loading="lazy" decoding="async"><figcaption>Выступаем вместе</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="cta" id="contact">
-      <div class="cta-top">
-        <p class="eyebrow">READY TO PLAY?</p>
-        <span>© 2026</span>
-      </div>
-      <h2>Давай<br><i>создавать.</i></h2>
-      <p>Напишите нам, чтобы узнать ближайшую дату набора и записать ребёнка.</p>
-      <div class="contact-actions">
-        <a class="button button-dark external-arrow" href="https://t.me/tunetots" target="_blank" rel="noopener">TELEGRAM TUNE TOTS</a>
-        <a class="button external-arrow" href="mailto:tunetotslab@gmail.com">НАПИСАТЬ EMAIL</a>
-        <a class="button button-blue external-arrow" href="https://t.me/nikolachenmusic" target="_blank" rel="noopener">НАПИСАТЬ НИКОЛЕ</a>
-      </div>
-      <div class="qr-block">
-        <div><p class="eyebrow">STAY TUNED</p><h3>Telegram<br>и Instagram</h3><p>Новости лаборатории, анонсы наборов и музыка из наших экспериментов.</p></div>
-        <img src="assets/contact/qr.png" alt="QR-коды Tune Tots Lab для Telegram и Instagram" loading="lazy">
-      </div>
-      <div class="cta-bottom">
-        <span>TUNE TOTS MUSIC LABORATORY</span>
-        <span>PLAY · IMPROVISE · CREATE</span>
-      </div>
-      <img class="cta-peek" src="assets/mascot/miley-keytar-peek.png" alt="Miley выглядывает справа, машет рукой и держит синтезатор" loading="lazy">
-    </section>
-  </main>
-
-  <footer>
-    <img class="footer-logo" src="assets/logo/tune-tots-transparent.png" alt="Tune Tots">
-    <a href="mailto:tunetotslab@gmail.com">tunetotslab@gmail.com</a>
-    <div class="footer-links"><a href="https://t.me/tunetots" target="_blank" class="brand-link arrow-up-right" rel="noopener">Telegram</a><a href="https://instagram.com/tunetots_lab" target="_blank" class="brand-link arrow-up-right" rel="noopener">Instagram</a></div>
-    <a class="footer-products" href="made-by/">
+      <a class="footer-products" href="made-by/">
       <span>MADE BY TUNE TOTS LAB</span>
-      <strong>Наши приложения <b class="brand-arrow arrow-right" aria-hidden="true"></b></strong>
+      <strong class="brand-link arrow-right" data-key="footer0">Наши приложения </strong>
     </a>
-  </footer>
-
-  <script src="content.js?v=20261006-1"></script>
-</body>
+    </footer>
+  </body>
 </html>

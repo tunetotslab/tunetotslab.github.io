@@ -36,7 +36,7 @@
 .catalogue-visual{margin:0;min-width:0;position:relative}
 .catalogue-media{display:grid;gap:12px;padding:clamp(16px,2.8vw,42px);border:2px solid var(--outline);border-radius:30px;background:var(--accent);box-shadow:10px 12px 0 var(--outline);align-items:center;justify-items:center;overflow:hidden}
 .catalogue-media img{width:100%;height:auto;object-fit:contain;max-height:590px;border:2px solid var(--ink);border-radius:12px;background:var(--paper)}
-.visual-portrait .catalogue-media img{width:auto;max-width:100%;max-height:620px}
+.visual-portrait .catalogue-media img{width:100%;max-width:calc(4px + 616px * 1097 / 1107);max-height:620px}
 .visual-duo .catalogue-media{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr);gap:13px}
 .visual-duo .catalogue-media img{max-height:500px;object-fit:contain}
 .visual-stack .catalogue-media img{max-height:430px;object-fit:contain}
@@ -52,7 +52,7 @@
 .catalogue-features article>span{display:block;font-size:10px;font-weight:1000;letter-spacing:.15em}
 .catalogue-features h3{font-size:clamp(25px,3vw,36px);line-height:.99;margin:28px 0 10px;overflow-wrap:anywhere}
 .catalogue-features p{font-size:15px;line-height:1.35;margin:0}
-.catalogue-end{background:var(--yellow);border-bottom:var(--border);text-align:center;padding-top:55px;padding-bottom:60px}
+#catalogue-end{background:var(--pink)}
 .catalogue-end h2{margin-bottom:30px}
 .catalogue-link:focus-visible,.catalogue-back:focus-visible,.catalogue-cta:focus-visible{outline:3px solid #17131c;outline-offset:3px}
 .theme-ink .catalogue-back:focus-visible{outline-color:var(--paper)}

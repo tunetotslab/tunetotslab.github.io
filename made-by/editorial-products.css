@@ -1,5 +1,5 @@
 /* Made by Tune Tots Lab — editorial product stories */
-#products,#field,.editorial-product,.catalogue-product{scroll-margin-top:90px}
+#products,#field,.editorial-product,.catalogue-product{scroll-margin-top:0}
 @media(min-width:1101px){.catalogue-list{grid-template-columns:repeat(4,minmax(0,1fr))}.catalogue-link{gap:9px;padding:14px 12px}.catalogue-link strong{font-size:clamp(16px,1.8vw,26px)}}
 .editorial-product{--current-ink:#17131c;--current-paper:#fffaf7;border-bottom:2px solid var(--ink);overflow:hidden}
 .editorial-intro,.editorial-feature{--bg:var(--paper);--fg:var(--ink);--mark:var(--ink);--accent:var(--pink);--soft:var(--yellow);background:var(--bg);color:var(--fg);padding:70px 5vw;border-bottom:2px solid var(--ink)}
@@ -16,8 +16,6 @@
 .editorial-feature.is-reverse .editorial-copy{order:2}
 .editorial-copy{min-width:0}.editorial-copy .eyebrow{line-height:1.35;margin-bottom:20px}
 .editorial-logo{display:block;width:auto;max-width:min(100%,440px);height:auto;max-height:125px;object-fit:contain;object-position:left;margin:0 0 25px}
-.product-chenpler .editorial-logo{max-height:105px}
-.product-vjam .editorial-logo{max-height:108px;max-width:min(310px,100%)}
 .editorial-wordmark{font-size:clamp(30px,4.4vw,62px);font-weight:1000;letter-spacing:-.075em;line-height:.9;margin-bottom:23px}
 .coil-brand-lockup{display:flex;align-items:center;gap:15px;width:fit-content;max-width:100%;padding:14px 18px;background:var(--ink);border:2px solid var(--ink);border-radius:19px;margin:0 0 24px}
 .coil-brand-lockup>img:first-child{width:44px;height:44px;object-fit:contain}
@@ -68,7 +66,6 @@
  .editorial-intro,.editorial-feature{padding:54px 5vw}
  .editorial-grid,.editorial-feature .editorial-grid,.editorial-feature.is-reverse .editorial-grid,.product-echo-bungalow .editorial-intro .editorial-grid,.product-coil-it .editorial-intro .editorial-grid{grid-template-columns:1fr;gap:28px}
  .editorial-feature.is-reverse .editorial-copy{order:0}
- .editorial-logo{max-height:110px}
  .editorial-media{width:min(100%,820px);margin:auto}
  .editorial-copy h2{font-size:clamp(41px,7.2vw,70px)}
  .editorial-copy h3{font-size:clamp(35px,6.2vw,58px)}
@@ -76,7 +73,6 @@
 @media(max-width:700px){
  .editorial-intro,.editorial-feature{padding:45px 6vw}
  .editorial-copy .eyebrow{margin-bottom:16px;font-size:10px}
- .editorial-logo{max-height:88px;margin-bottom:18px}
  .editorial-wordmark{font-size:37px;margin-bottom:18px}
  .editorial-copy h2{font-size:clamp(38px,9.5vw,55px)}
  .editorial-copy h3{font-size:clamp(32px,8.7vw,49px)}
@@ -115,8 +111,8 @@
 .mode-phones.equal-phones .editorial-shot,.mode-phones.equal-phones .editorial-shot:nth-child(2){width:min(100%,245px);align-self:start;justify-self:center}
 .equal-phones .shot-open{aspect-ratio:375/812;display:grid;place-items:center}
 .equal-phones .shot-open img{width:100%;height:100%;object-fit:contain;min-height:0;background:var(--ink)}
-.product-chenpler .editorial-intro .editorial-grid,.product-vjam .editorial-intro .editorial-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
-.product-chenpler .mode-stack.equal-wide .editorial-shot,.product-vjam .mode-stack.equal-wide .editorial-shot{max-width:560px}
+.product-chenpler .editorial-intro .editorial-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.product-chenpler .mode-stack.equal-wide .editorial-shot{max-width:560px}
 .product-vocablik .mode-stack.equal-voc .editorial-shot{max-width:580px}
 #inside-field,#field-toolkit{padding-top:62px;padding-bottom:62px}
 #inside-field .screen-story{min-height:460px;padding:30px}
@@ -135,7 +131,7 @@
  #inside-field .screen-copy p{font-size:15px;line-height:1.4}
 }
 @media(max-width:1000px){
- .product-chenpler .editorial-intro .editorial-grid,.product-vjam .editorial-intro .editorial-grid{grid-template-columns:1fr}
+ .product-chenpler .editorial-intro .editorial-grid{grid-template-columns:1fr}
 }
 @media(max-width:700px){
  .editorial-intro,.editorial-feature{padding:40px 6vw}
@@ -165,21 +161,23 @@
 .catalogue-brands .brand-vocablik{background:var(--pink)}
 .catalogue-brands .brand-echo{background:var(--green)}
 .catalogue-brands .brand-gunk{background:var(--purple)}
-.catalogue-brands .brand-vjam{background:#231c2b;color:var(--white)}
-.catalogue-brands .brand-coil{background:#443249;color:var(--white)}
-.catalogue-brands .brand-vjam .catalogue-brand>img{max-width:152px}
+.catalogue-brands .brand-vjam{background:#212121;color:var(--white)}
+.catalogue-brands .brand-coil{background:var(--coil);color:var(--ink)}
+.brand-coil .catalogue-brand img,.tone-coil .coil-brand-free img{filter:brightness(0)}
+.catalogue-brands .brand-vjam .catalogue-brand{padding:0;overflow:visible}
+.catalogue-brands .brand-vjam .catalogue-brand>img{max-width:172px;height:128%}
 .catalogue-brands .brand-coil .catalogue-brand>img:first-child{width:66%;max-width:175px;order:2}
 .catalogue-brands .brand-coil .catalogue-coil-symbol{width:29%;max-width:65px}
 .catalogue-brands .brand-echo .catalogue-brand>img{max-width:230px}
 /* Screens use a single clean edge, no padded or nested screen shapes. */
 .product-metronome .equal-phones .shot-open{display:block;aspect-ratio:auto;padding:0;border:2px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 6px 0 var(--ink);background:var(--paper)}
-.product-metronome .equal-phones .shot-open img{width:100%;height:auto;aspect-ratio:375/812;object-fit:cover;object-position:center;border-radius:0;background:var(--paper);display:block}
+.product-metronome .equal-phones .shot-open img{width:100%;height:auto;aspect-ratio:414/896;object-fit:contain;object-position:center;border-radius:0;background:var(--paper);display:block}
 .product-metronome .equal-phones .editorial-shot figcaption{margin-top:14px}
 .product-vocablik .equal-voc .shot-open{aspect-ratio:auto;display:block;overflow:hidden;border-radius:15px;padding:0;box-shadow:5px 6px 0 var(--ink);background:var(--paper)}
 .product-vocablik .equal-voc .shot-open img{width:100%;height:auto;object-fit:contain;display:block;border-radius:0}
 .product-vocablik .editorial-media .editorial-shot{max-width:620px}
 .product-vocablik .editorial-media.mode-stack .editorial-shot{max-width:620px}
-.tone-coil{--bg:#382a43;--fg:var(--white);--mark:var(--white);--accent:var(--pink);--soft:#4a3950}
+.tone-coil{--bg:var(--coil);--accent:var(--pink);--soft:var(--paper)}
 .coil-brand-lockup.coil-brand-free{padding:0;background:none;border:0;border-radius:0;gap:20px;width:fit-content;max-width:100%;margin-bottom:30px}
 .coil-brand-lockup.coil-brand-free>img:first-child{width:66px;height:66px;object-fit:contain}
 .coil-brand-lockup.coil-brand-free .editorial-logo{width:min(300px,70%);max-width:300px;max-height:75px;margin:0;object-fit:contain}
@@ -205,3 +203,101 @@
 
 /* Approved Echo Bungalow monochrome mark with one character. */
 .product-echo-bungalow .echo-logo{width:min(100%,410px);height:auto;max-height:none;object-fit:contain}.catalogue-brands .brand-echo .catalogue-brand{padding:0 2px}.catalogue-brands .brand-echo .catalogue-brand>img{width:100%;height:100%;max-width:230px;object-fit:contain}
+
+/* Keep the introduction compact and the screenshots at their native ratio. */
+.made-hero .hero-lab-art img,.field-miley,.phone-shell img,.process-object{height:auto}
+.field-intro.section{padding-block:clamp(50px,5vw,80px);gap:4vw}
+.field-intro .field-logo{width:min(74%,425px);height:auto;margin:0 0 22px}
+.field-intro .field-visual{min-height:0}
+.field-intro .field-miley{width:min(470px,88%)}
+.field-copy h2{font-size:clamp(46px,5vw,75px);line-height:1;margin-bottom:20px}
+.field-origin{padding:14px 18px;margin-top:14px}
+.field-description{margin-bottom:12px}
+.field-intro .product-actions{margin-top:22px}
+.product-vocablik .editorial-copy h2{font-size:clamp(40px,4.5vw,66px);line-height:1.04}
+.product-vocablik .editorial-media.mode-stack .editorial-shot:nth-child(n){width:100%;justify-self:center}
+.product-points li{line-height:1.42}
+.editorial-actions,.catalogue-actions{row-gap:16px}
+.editorial-copy h2,.editorial-copy h3,.catalogue-copy h2{line-height:1.03}
+.editorial-shot figcaption{letter-spacing:.02em}
+@media(max-width:1000px){
+  .field-intro.section{gap:30px}
+  .field-intro .field-miley{width:min(360px,78%)}
+  .field-intro .field-logo{width:min(65%,320px)}
+  .field-visual .soft-blob{max-height:90%;max-width:75%}
+  .field-visual .hand-note{bottom:0}
+  .editorial-grid,.editorial-feature .editorial-grid,.editorial-feature.is-reverse .editorial-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  .field-intro .field-logo{margin-bottom:16px}
+  .field-intro .product-actions{gap:10px;align-items:stretch}
+  .field-intro .app-button{padding:5px 16px 5px 6px;justify-content:flex-start;gap:12px}
+  .field-intro .app-button:after{margin-left:auto}
+  .field-intro .app-button img{width:42px;height:42px}
+  .field-intro .field-miley{width:min(67%,260px)}
+  .product-vocablik .editorial-copy h2,.field-copy h2,.editorial-copy h2,.catalogue-copy h2{font-size:min(11.5vw,48px)}
+  .editorial-actions,.catalogue-actions{gap:14px;align-items:flex-start}
+}
+.effect-orbit img{height:auto}
+.field-visual .hand-note{position:static;justify-self:end;margin:14px 4% 0 0}
+@media(max-width:1000px){
+  .section-head{display:block}
+  .section-head>p{max-width:650px}
+}
+@media(max-width:700px){
+  .capability h3{font-size:min(9.4vw,40px)}
+  :lang(hy) .editorial-shot figcaption{overflow-wrap:anywhere}
+}
+
+/* Each number occupies its own row above both the logo and the screenshot. */
+.editorial-intro,.editorial-feature,#field.field-intro,#gunk-punk.catalogue-product{padding-top:clamp(38px,4vw,64px)}
+.editorial-product .editorial-grid,#gunk-punk .catalogue-intro,#field.field-intro{
+  row-gap:clamp(28px,2.6vw,40px);
+  align-items:start;
+}
+.eyebrow.product-label{grid-column:1 / -1;grid-row:1;margin:0;order:-1;line-height:1.4}
+.editorial-media.mode-phones,.catalogue-visual{margin-block:0}
+@media(min-width:1001px){
+  .editorial-product .editorial-intro .editorial-grid,#gunk-punk .catalogue-intro{
+    max-width:1320px;
+    grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+    column-gap:4vw;
+  }
+}
+.editorial-copy>.editorial-logo,#gunk-punk .catalogue-wordmark{
+  display:block;
+  width:min(100%,430px);
+  height:auto;
+  max-width:none;
+  max-height:none;
+  margin:0 0 clamp(25px,2.4vw,38px);
+}
+/* Account for the transparent edges of the source wordmarks. */
+.chenpler-wordmark{width:min(100%,540px);overflow:hidden;margin:0 0 clamp(25px,2.4vw,38px)}
+.chenpler-wordmark .editorial-logo{width:111%;max-width:none;max-height:none;margin:-7% 0 -7% -4.6%}
+.product-metronome .editorial-copy>.editorial-logo{margin-top:max(-3%,-14px);margin-bottom:16px}
+.coil-brand-free .coil-lockup{height:auto}
+.hero-copy .hero-lead,.products-index-head>p,.field-description,.toolkit-head>p,.section-head>p{font-size:clamp(20px,1.6vw,24px);line-height:1.42}
+.field-origin p,.capability p,#inside-field .screen-copy p,.product-points,.catalogue-story p,.process-line p{
+  font-size:clamp(18px,1.32vw,20px);line-height:1.43;
+}
+.editorial-copy>p:not(.eyebrow):not(.editorial-wordmark),.catalogue-copy>p:not(.eyebrow){font-size:clamp(19px,1.4vw,22px)}
+.editorial-copy .editorial-lead{font-size:clamp(21px,1.7vw,25px)!important}
+.editorial-shot figcaption,.catalogue-visual figcaption,.editorial-status,.catalogue-back,.screen-copy>span,.app-button small{font-size:13px;line-height:1.38;letter-spacing:.04em}
+.app-button strong{font-size:16px}
+#inside-field .screen-copy,.process-line article,.capability{overflow-wrap:break-word;hyphens:auto}
+.product-chenpler .editorial-copy h2{font-size:clamp(40px,3.95vw,64px)}
+.product-coil-it .coil-brand-free{width:min(100%,430px)}
+.product-coil-it .coil-brand-free .coil-lockup{width:calc(100% - 86px);max-width:none;max-height:none}
+@media(max-width:700px){
+  .product-chenpler .editorial-copy h2{font-size:min(9.4vw,48px)}
+  .product-coil-it .coil-brand-free .coil-lockup{width:calc(100% - 66px)}
+}
+.catalogue-status{font-size:13px}
+.catalogue-features p{font-size:18px;line-height:1.4}
+
+@media(min-width:701px) and (max-width:900px){
+  .catalogue-features{grid-template-columns:1fr}
+  .catalogue-features article{min-height:auto}
+  .catalogue-features h3{margin:15px 0 8px}
+}
