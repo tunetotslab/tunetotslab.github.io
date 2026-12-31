@@ -1,1 +1,237 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Привет, 2027! — Tune Tots Lab</title><style>*{box-sizing:border-box}body{margin:0;background:#ff9de9;color:#161616;font:18px/1.5 Arial,sans-serif;overflow-x:hidden}.shape{position:fixed;z-index:-1;width:65vw;height:65vw;border-radius:40% 60% 70% 30%;background:#eaff38;animation:roll 17s infinite alternate ease-in-out;top:-20%;left:-15%}.shape.b{background:#72d18a;top:45%;left:55%;animation-delay:-8s}.shape.c{background:#8e8aff;top:30%;left:-35%;animation-delay:-4s}@keyframes roll{to{transform:translate(25vw,20vh) rotate(170deg);border-radius:70% 30% 40% 60%}}main{max-width:780px;margin:auto;padding:48px 24px 70px}header{font-weight:900;letter-spacing:.18em;border-bottom:2px solid;padding-bottom:14px}h1{font-size:clamp(65px,15vw,145px);line-height:.85;letter-spacing:-.09em;margin:45px 0}article{background:#ffb9ef;border:2px solid;padding:clamp(20px,5vw,42px);box-shadow:9px 9px 0 #171717}a{color:inherit} .download{display:block;background:#eaff38;border:2px solid;padding:20px;text-align:center;font-weight:900;text-decoration:none;margin:25px 0}nav{display:flex;flex-wrap:wrap;gap:9px}nav a{border:2px solid;padding:9px 13px;background:#fff;text-decoration:none;font-weight:bold}small{display:block;margin-top:20px}@media(prefers-reduced-motion:reduce){.shape{animation:none}}</style></head><body><div class="shape"></div><div class="shape b"></div><div class="shape c"></div><main><header>TUNE TOTS LAB / 2027 ✳</header><h1>Привет,<br>2027!</h1><article><p>Пусть этот год будет ещё лучше предыдущих! Желаем вам сочинить много классных треков, выступить на любимых фестивалях и записать свой первый (или сто первый) альбом. А если что-то пойдёт не по плану — назовите это импровизацией.</p><p>Наш итальянский дизайнер Маэли Смилуцци Давизи (он же Miley Smilus Davis) подготовил для вас фирменный календарь. Двенадцать месяцев, звери, застигнутые врасплох собственным арт-проектом, и ни одного скучного дня.</p><p>Скачивайте, распечатывайте и пользуйтесь в своё удовольствие!</p><a class="download" href="./calendar-2027.pdf" download="Tune-Tots-2027.pdf">↓ СКАЧАТЬ КАЛЕНДАРЬ · PDF</a><p>С вами команда <strong>Tune Tots Lab.</strong></p><nav><a href="https://www.instagram.com/tunetots_lab/">Instagram</a><a href="https://t.me/tunetots">Telegram</a><a href="https://t.me/nikolachenmusic">Написать Николе</a><a href="mailto:tunetotslab@gmail.com">Email</a><a href="/">Наш сайт</a></nav><small>PLAY • IMPROVISE • CREATE</small></article></main></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#ff9df2">
+<title>Привет, 2027! — Календарь Tune Tots Lab</title>
+<meta name="description" content="Овцы под диско-шаром и ещё одиннадцать месяцев музыки и зверей. Новогодний календарь Tune Tots Lab.">
+<meta property="og:image" content="https://tunetotslab.github.io/calendar-2027/month-01.jpg">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css?v=20261231-2">
+<link rel="stylesheet" href="/assets/ui/brand-arrows.css?v=20261230-7">
+<link rel="stylesheet" href="/assets/ui/shared.css?v=20261230-7">
+<style>
+#motion{display:grid;place-items:center;border:1px solid #17131c80;border-radius:99px;width:42px;height:32px;cursor:pointer;background:transparent;color:var(--ink)}
+#motion:hover{background:var(--yellow)}
+#motion:before{content:"";width:4px;height:12px;border-inline:3px solid}
+#motion[aria-pressed=true]:before{width:0;height:0;border:6px solid transparent;border-right:0;border-left:10px solid;margin-left:3px}
+.paused *{animation-play-state:paused!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
+.gift{isolation:isolate;position:relative;display:grid;grid-template-columns:53% 47%;grid-template-areas:"title book" "letter book";align-content:center;min-height:calc(100svh - 132px);padding:clamp(42px,5.5vh,86px) 5vw;overflow:hidden;background:var(--pink)}
+.intro-title{grid-area:title;align-self:end}
+.gift h1{font-size:min(11.55vw,18.5vh,200px);line-height:.84;margin:0 0 .18em -.045em}
+.gift h1 span{display:block;font-size:1.12em;line-height:.9}
+.letter{grid-area:letter;max-width:min(46vw,655px);align-self:start}
+.letter p{margin:0 0 .8em;line-height:1.3;font-size:clamp(18px,1.48vw,23px);letter-spacing:-.02em}
+.letter .hero-actions{margin-top:27px;gap:15px 25px}
+.letter .button{white-space:nowrap}
+figure{grid-area:book;position:relative;align-self:center;display:grid;justify-items:center;margin:0;gap:clamp(28px,4.6vh,52px);padding:14px 0 0}
+#art{width:163%;height:auto;aspect-ratio:1;position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);z-index:-2;pointer-events:none}
+.stack{position:relative;width:min(31.5vw,45.5vh,490px);min-width:min(26vw,365px);transform:rotate(5deg);isolation:isolate;touch-action:pan-y}
+.stack:before,.stack:after{content:"";position:absolute;inset:0;z-index:-2;transform:rotate(-13deg) translate(-2%,1%);background:#47bc72;border:1.5px solid;box-shadow:0 12px 25px #30113238}
+.stack:after{background:var(--lemon);transform:rotate(-7deg) translate(-1%,1%);z-index:-1;box-shadow:0 6px 14px #30113236}
+.stack img{display:block;width:100%;aspect-ratio:722/1020;border:1.5px solid;box-shadow:0 5px 10px #30113240;background:#727cff;user-select:none}
+.rings{display:flex;justify-content:space-between;position:absolute;inset:-2% 9% auto;height:4.1%;pointer-events:none}
+.rings i{width:1.65%;height:100%;background:linear-gradient(to right,#111,#666 20%,#eee 48%,#242124 71%);border:1px solid;border-radius:6px;box-shadow:1px 2px 1px #21153688}
+.rings i:after{display:block;content:"";position:absolute;background:var(--ink);bottom:-1px;width:2.3%;aspect-ratio:1;transform:translateX(-30%);border-radius:100%;z-index:-1}
+
+.stack:before{background:var(--green)}.stack:after{background:var(--yellow)}
+.stack a{display:block}
+.controls{display:flex;align-items:center;gap:14px;position:relative}
+.controls button{background:var(--yellow);border:var(--border);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.controls button:hover{box-shadow:3px 4px var(--ink);transform:translate(-2px,-2px)}
+.controls .brand-arrow{width:24px;height:24px}
+output{text-align:center;min-width:148px;border:var(--border);border-radius:99px;background:var(--pink);padding:13px 14px;line-height:18px;font-weight:900;text-transform:uppercase;font-size:14px;letter-spacing:.035em}
+.sign{background:var(--yellow);padding:5vw;position:relative;overflow:hidden}
+.sign h2{font-size:clamp(55px,7.3vw,130px);line-height:1;position:relative;z-index:2}
+.sign .contact-actions{max-width:69%;margin:40px 0 0}
+.sign .mascot{position:absolute;width:29vw;height:100%;object-fit:contain;object-position:right bottom;right:0;bottom:-5%;pointer-events:none}
+@media(max-width:1050px){.letter .hero-actions{align-items:flex-start;flex-direction:column}.gift h1{font-size:11.5vw}.letter p{font-size:17px}.sign .contact-actions{max-width:72%}}
+@media(max-width:760px){
+.gift{grid-template-columns:100%;grid-template-areas:"title" "book" "letter";padding:34px 6vw 45px;gap:24px}
+.gift h1{font-size:min(21.3vw,115px);margin-bottom:0}
+.gift .eyebrow{margin-bottom:18px}
+.gift figure{padding:12px 0 0;gap:29px}
+#art{width:135%;top:44%;max-width:680px}
+.stack{width:min(58vw,330px)}
+.letter{max-width:100%;margin-top:7px}
+.letter p{font-size:18px}
+.letter .hero-actions{gap:20px;align-items:center;flex-direction:row}
+.sign{padding:38px 6vw 48px}
+.sign .contact-actions{max-width:100%;margin-top:24px;gap:10px}
+.sign .mascot{width:42vw;right:-10%;bottom:-2%}
+.sign h2{font-size:11vw}
+.controls{gap:10px}
+}
+@media(max-width:480px){.letter .hero-actions{flex-direction:column}.letter .button{width:100%}.sign .button{font-size:13px;padding:15px 16px}.sign .mascot{width:45vw;right:-12%}}
+</style>
+</head>
+<body>
+<header class="nav">
+      <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-aria-label="navLabel0"><span></span><span></span><span></span></button>
+      <button type="button" id="motion" aria-label="Остановить анимацию" aria-pressed="false"></button><nav>
+        <a href="/#about" data-key="nav0">Лаборатория</a>
+        <a href="/#course" data-key="nav1">Курс</a>
+        <a href="/#program" data-key="nav2">Программа</a>
+        <a href="/made-by/" data-key="nav3">Продукты</a>
+        <a href="/#contact" data-key="nav4">Записаться</a>
+      </nav>
+      <a class="brand" href="https://www.instagram.com/tunetots_lab/" target="_blank" rel="noopener" title="Instagram Tune Tots">
+        <img src="/assets/logo/tune-tots-transparent.webp" alt="Tune Tots · Instagram" width="420" height="420">
+      </a>
+    </header>
+    <div class="mobile-menu-backdrop" aria-hidden="true"></div>
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true" inert="">
+      <p data-key="menu0">Меню / Tune Tots Lab</p>
+      <nav aria-label="Мобильная навигация" data-aria-label="menuLabel0">
+        <a href="/#about"><span>01</span><b data-key="menu1">Лаборатория</b></a>
+        <a href="/#course"><span>02</span><b data-key="menu2">Курс</b></a>
+        <a href="/#program"><span>03</span><b data-key="menu3">Программа</b></a>
+        <a class="mobile-products-link" href="/made-by/"><span>04</span><b data-key="menu4">Наши приложения</b></a>
+        <a href="/#contact"><span>05</span><b data-key="menu5">Контакты</b></a>
+      </nav>
+      <small>PLAY · IMPROVISE · CREATE</small>
+    </aside>
+    
+<main>
+<section class="gift">
+<div class="intro-title">
+<p class="eyebrow">Tune Tots Lab / Календарь</p>
+<h1>ПРИВЕТ,<span>2027!</span></h1>
+</div>
+<figure aria-label="Календарь Tune Tots Lab на 2027 год">
+<div class="stack"><a href="./calendar-2027.pdf" target="_blank" rel="noopener" aria-label="Открыть календарь в PDF"><img id="page" src="month-01.jpg" alt="Январь. Две овечки под диско-шаром" draggable="false" fetchpriority="high"></a><div class="rings" aria-hidden="true"></div></div>
+<figcaption class="controls"><button type="button" class="circle" id="prev" aria-label="Предыдущий месяц"><b class="brand-arrow" style="--tt-turn:180deg"></b></button><output aria-live="polite">Январь · 01/12</output><button type="button" class="circle" id="next" aria-label="Следующий месяц"><b class="brand-arrow arrow-right"></b></button></figcaption>
+</figure>
+<div class="letter">
+<p class="hero-text"><b>С Новым годом!</b> Пусть он будет ещё лучше предыдущего! Желаем, чтобы в 2027-м вы сочините кучу классных треков, сыграете на любимом фестивале и выпустите свой первый или сто первый альбом. Если вступите на такт раньше, скажите, что это джаз.</p>
+<p class="hero-text">Дарим вам календарь Tune Tots. Наш итальянский дизайнер <b>Маэли Смилуцци Давизи</b> (в Дилижане просто Майли Смайлз Дэвис) весь год ловил зверей врасплох. В январе попал на подпольную дискотеку овец.</p>
+<div class="hero-actions">
+<a class="button button-dark down-arrow" href="./calendar-2027.pdf" download="Tune-Tots-2027.pdf">СКАЧАТЬ КАЛЕНДАРЬ</a>
+<a class="text-link brand-link arrow-up-right" href="./calendar-2027.pdf" target="_blank" rel="noopener">ОТКРЫТЬ PDF · 12 МБ</a>
+</div>
+</div>
+</section>
+<section class="marquee" aria-label="Tune Tots principles" data-aria-label="marqueeLabel0">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PLAY · IMPROVISE · CREATE ·</span>
+          </div>
+        </div>
+      </section>
+<section class="sign" id="contact">
+<h2>С вами команда<br><i>Tune Tots Lab.</i></h2>
+<div class="contact-actions">
+          <a class="button button-dark external-arrow" href="https://t.me/tunetots" target="_blank" rel="noopener">TELEGRAM TUNE TOTS</a>
+          <a class="button button-green external-arrow" href="https://www.instagram.com/tunetots_lab/" target="_blank" rel="noopener">INSTAGRAM TUNE TOTS</a>
+          <a class="button button-pink external-arrow" href="mailto:tunetotslab@gmail.com" data-key="contact3">НАПИСАТЬ EMAIL</a>
+          <a class="button button-blue external-arrow" href="https://t.me/nikolachenmusic" target="_blank" rel="noopener" data-key="contact4">НАПИСАТЬ НИКОЛЕ</a>
+        <a class="button button-dark brand-link arrow-up-right" href="/">НАШ САЙТ</a></div>
+<img class="mascot" src="/assets/mascot/miley-keytar-peek.webp" alt="" loading="lazy">
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s), btn=$('.mobile-menu-toggle'), menu=$('.mobile-menu');
+function toggleMenu(open){
+ document.body.classList.toggle('menu-open',open);
+ btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');
+ menu.inert=!open;menu.setAttribute('aria-hidden',!open)
+}
+btn.onclick=()=>toggleMenu(menu.inert);
+$('.mobile-menu-backdrop').onclick=()=>toggleMenu(false);
+menu.onclick=()=>toggleMenu(false);
+const months='Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь'.split(' ');
+const page=$('#page'), stack=$('.stack'), out=$('output'), motion=$('#motion');
+let current=0, paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const path=i=>'month-'+String(i+1).padStart(2,'0')+'.jpg';
+$('.rings').innerHTML='<i></i>'.repeat(21);
+function turn(n){
+ current=(current+n+12)%12;
+ page.src=path(current);page.alt=months[current]+' 2027 — Tune Tots Lab';
+ out.textContent=months[current]+' · '+String(current+1).padStart(2,'0')+'/12';
+ if(!paused)page.animate([{transform:'translateX('+(n*9)+'%) rotate('+(n*3)+'deg)',opacity:.5},{transform:'none',opacity:1}],{duration:260,easing:'ease-out'});
+ new Image().src=path((current+n+12)%12)
+}
+$('#prev').onclick=()=>turn(-1);$('#next').onclick=()=>turn(1);
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!menu.inert){toggleMenu(false);btn.focus()}
+ if(!menu.inert||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)
+});
+let start;
+stack.addEventListener('touchstart',e=>{start=e.touches[0]},{passive:true});
+stack.addEventListener('touchend',e=>{
+ if(!start)return;
+ let now=e.changedTouches[0],dx=now.clientX-start.clientX;
+ if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(now.clientY-start.clientY)){e.preventDefault();turn(dx>0?-1:1)}
+ start=null
+},{passive:false});
+const art=document.createElement('canvas');art.id='art';art.setAttribute('aria-hidden','true');
+$('figure').prepend(art);
+const ctx=art.getContext('2d');art.width=art.height=1500;
+const colors=['#45b96e','#f8ff25','#ff9df2','#45b96e','#f8ff25','#727cff'];
+let time=0,last=0;
+function draw(){
+ ctx.clearRect(0,0,1500,1500);
+ for(let k=0;k<6;k++){
+  ctx.beginPath();
+  for(let j=0;j<=480;j++){
+   const a=j*Math.PI/240, r=(566-k*72)*(1+.139*Math.cos(9*a+time+k*.48)+.049*Math.sin(4*a-time*1.8)+.056*Math.sin(2*a+time*.75));
+   const x=750+Math.cos(a)*r,y=750+Math.sin(a)*r;
+   if(j)ctx.lineTo(x,y);else ctx.moveTo(x,y)
+  }
+  ctx.closePath();ctx.fillStyle=colors[k];ctx.fill()
+ }
+}
+function loop(t){
+ if(paused)return;
+ if(t-last>40){time+=Math.min(t-last,65)*.00056;last=t;draw()}
+ requestAnimationFrame(loop)
+}
+function applyMotion(){
+ document.body.classList.toggle('paused',paused);motion.setAttribute('aria-pressed',paused);
+ motion.setAttribute('aria-label',paused?'Запустить анимацию':'Остановить анимацию');
+ if(!paused)requestAnimationFrame(loop)
+}
+motion.onclick=()=>{paused=!paused;applyMotion()};
+draw();applyMotion();
+</script>
+</body></html>
